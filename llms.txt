@@ -1,63 +1,31 @@
-# TJK Detay
+# TJK Detay (tjkdetay.com)
 
-> TJK Detay (tjkdetay.com) nedir? Türkiye at yarışları için yapay zekâ destekli, bağımsız at yarışı analiz platformu. Ücretsiz yapay zeka at yarışı araçları (sanal koşu, banko, karne) ve tahmin sayfası: https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/
+> Türkiye Jokey Kulübü (TJK) at yarışları için Türkçe analiz sitesi. Her koşu aynı kural tablosuyla puanlanır (ilk 4 + sürpriz adayları); 50'ye yakın yorumcunun tahminleri toplanıp "Yorumcu Borsası"nda karşılaştırılır; sonuçlar ve açık karne her gün yayımlanır. Bilgi amaçlıdır, bahis tavsiyesi değildir. 18+. Son güncelleme: 04.12.2026.
 
-> Türkiye at yarışları (TJK) için bağımsız günlük koşu analizi: her koşu için kural tablosundan çıkan ilk 4, yorumcu favorisi ve sürpriz olasılığı; koşu sonrası sonuç ve ödemeler. Ayrıca at yarışı sözlüğü, rehber yazıları ve jokey istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir. Türkiye Jokey Kulübü ile bağlantısı yoktur, bahis kabul etmez.
+## Ana bölümler
+- [Yorumcu Borsası](https://tjkdetay.com/yorumcu-borsasi/): TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
+- [Sürpriz Atlar](https://tjkdetay.com/surpriz-atlar/): TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu v
+- [Favori Atlar](https://tjkdetay.com/favori-atlar/): TJK favori atlar: her koşuda en çok yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, k
+- [Günlük Program](https://tjkdetay.com/program/): 4 Aralık 2026 İzmir ve Antalya TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
+- [Sonuçlar](https://tjkdetay.com/sonuclar/): 28 Kasım 2026 Adana ve İstanbul at yarışı sonuçları: ganyan, ikili, sıralı ikili, sıralı üçlü, tabela, 6'lı, 5'li, 4'lü ve 3'lü ganyan ödemeleri.
+- [Koşular](https://tjkdetay.com/kosular/): 4 Aralık 2026 İzmir ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
+- [Yapay Zeka At Yarışı Tahminleri](https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/): TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
+- [Altılı Ganyan Tahminleri](https://tjkdetay.com/altili-ganyan-tahminleri/): 28 Kasım 2026 altılı ganyan tahminleri: Adana 1. altılı, Adana 2. altılı, İstanbul 1. altılı, İstanbul 2. altılı.
+- [Altılı Ganyan Sonuçları](https://tjkdetay.com/altili-ganyan-sonuclari/): 27 Kasım 2026 altılı ganyan sonuçları ve ikramiyeleri; son 30 günün bütün altılı ödemeleri ve 2026'nın en yüksek ikramiyeleri. Kaynak TJK.
+- [Tahmin Kanıtı (karne)](https://tjkdetay.com/tahmin-kaniti/): TJK Detay ilk 4 tahminlerini koşudan önce SHA-256 ile mühürler, koşu bitince açıklar. Tahminin sonradan değiştirilmediğini kendin doğrula.
+- [Başarılı Tahminler](https://tjkdetay.com/basarili-tahminler/): Koşudan önce yayımladığımız altılı, 7'li, 5'li ve 3'lü kuponlardan tutanlar, TJK kesin ikramiyeleri ve kazanan atlarıyla tarih tarih liste.
+- [Muhtemel ve AGF](https://tjkdetay.com/muhtemel-agf/): 28 Kasım 2026 Adana ve İstanbul at yarışları için koşu öncesi son muhtemel ganyan oranları ve AGF yüzdeleri, koşu koşu sıralı.
+- [Hipodromlar](https://tjkdetay.com/hipodromlar/): Türkiye'deki 10 hipodrom: Veliefendi, Ankara 75. Yıl, İzmir Şirinyer, Bursa, Adana, Kocaeli, Elazığ, Diyarbakır, Şanlıurfa, Antalya.
+- [Jokey İstatistikleri](https://tjkdetay.com/jokey-istatistikleri/): 2026 TJK jokey istatistikleri: galibiyet, 2.-3.lük, kazanma ve ilk 3 oranları; İstanbul, Ankara, İzmir, Bursa, Adana ve diğer hipodromlarda en başarılı…
+- [Rehber](https://tjkdetay.com/rehber/): At yarışı rehberi: altılı ganyan nasıl oynanır, AGF nasıl okunur, koşu cinsleri, handikap puanı, idman dereceleri ve pist türleri üzerine özgün yazılar.
+- [Sözlük](https://tjkdetay.com/sozluk/): At yarışı sözlüğü: ganyan, AGF, eküri, apranti, handikap puanı ve 124 terimin kısa, anlaşılır tanımı. Örnekli ve sık sorulan sorularla.
+- [Hakkımızda](https://tjkdetay.com/hakkimizda/): TJK Detay'ın koşu analiz yöntemi: kural tablosu, ilk 4, yorumcu favorisi, sürpriz listesi ve sürpriz olasılığı. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-TJK Detay her koşudaki bütün atları aynı kural tablosundan geçirir: son koşuya göre kilo değişimi, sınıf yönü, idman ve galop dereceleri, jokey başarısı, pist ve mesafe uyumu, son koşu sonucu ve mazeret. Artı ile eksinin farkı en yüksek dört at 'ilk 4' olur. Yorumcuların en çok seçtiği ama ilk 4'te olmayan at 'Y atı' olarak ayrıca verilir. Seçimler koşudan önce yayımlanır, sonradan değiştirilmez; isabet gün gün Performans sayfasında tutulur.
+## Yöntem
+- Kural tablosu: HP, son koşular, derece, kilo, sınıf, idman ve jokey ölçütleriyle her at puanlanır; ilk 4 ve sürpriz listesi bu tablodan çıkar.
+- Yorumcu Borsası: yorumcuların yazdığı atlar, kaç kişinin hangi sırayla yazdığı, güçlü yorumcu karnesi (geçmiş isabet) ve canlı para hareketi.
+- Geriye dönük test: kazanan ilk 4'te %60, ilk 4 + yorumcu favorisi %74 (22 gün, 354 koşu).
 
-## Günlük
-- [Günün özeti](https://tjkdetay.com/): sonuç tabelası, isabet, çok ayaklı oyun ödemeleri
-- [Bugünkü tahminler](https://tjkdetay.com/kosular/): koşu koşu ilk 4, yorumcu favorisi, sürpriz olasılığı
-- [Yarış programı](https://tjkdetay.com/program/): atlar, jokeyler, kilolar, son 6 koşu
-- [Sonuçlar](https://tjkdetay.com/sonuclar/): ganyan, ikili, sıralı üçlü, tabela, 6'lı/5'li/4'lü/3'lü ganyan ödemeleri
-- [Muhtemel ve AGF](https://tjkdetay.com/muhtemel-agf/): koşu öncesi son oranlar
-- [Canlı yayın](https://tjkdetay.com/canli/): TJK TV resmi YouTube yayınları
-- [Hazır kuponlar](https://tjkdetay.com/hazir-kuponlar/): her altılı için düşük, orta, büyük bütçe ve süper kupon, canlı durum
-- [AGF tablosu](https://tjkdetay.com/agf-tablosu/): bugünün altılılarında ayak ayak AGF yüzdeleri ve eşiğe göre otomatik AGF kuponu
-- [Antrenör istatistikleri](https://tjkdetay.com/antrenorler/): 2026 TJK antrenör sayfaları; galibiyet, kazanma oranı, hipodrom ve pist kırılımı
-- [At sahibi istatistikleri](https://tjkdetay.com/sahipler/): 2026 TJK at sahibi sayfaları; galibiyet, kazanma oranı, en çok kazandıran atlar
-- [Performans](https://tjkdetay.com/performans/): gün gün isabet karnesi
-
-## Başvuru
-- [At yarışı sözlüğü](https://tjkdetay.com/sozluk/): terimlerin kısa tanımları
-- [Rehber](https://tjkdetay.com/rehber/): altılı ganyan, AGF, koşu cinsleri, idman, pist türleri
-- [Jokey istatistikleri](https://tjkdetay.com/jokeyler/): sezon sıralaması ve jokey profilleri
-- [Hipodromlar](https://tjkdetay.com/hipodromlar/): 10 hipodromun pistleri ve jokeyleri
-- [Atlar](https://tjkdetay.com/atlar/): koşan atların 2026 koşu kaydı ve dereceleri
-- [Hakkımızda ve yöntem](https://tjkdetay.com/hakkimizda/)
-
-## Kelime sayfaları
-- [Altılı ganyan tahminleri](https://tjkdetay.com/altili-ganyan-tahminleri/): bugünkü altılı ayakları, saatler, ikramiyeler
-- [Altılı ganyan sonuçları](https://tjkdetay.com/altili-ganyan-sonuclari/): altılı ne verdi; son 30 günün ikramiyeleri, 2026 en yüksekleri
-- [Altılı ganyan hesaplama](https://tjkdetay.com/altili-ganyan-hesaplama/): kupon tutarı ve kombinasyon; sıralı ikili, üçlü, tabela virgüllü hesap
-- [Sanal koşu](https://tjkdetay.com/sanal-kosu/): günün koşularını verilere göre sanal koşturma, 1.000 koşuda kazanma/ilk 3 yüzdeleri
-- [TJK tek altılı](https://tjkdetay.com/tek-altili/): her ayakta AGF 1.si tek kolon, AGF ilk 2/3 kuponları ve 2026 arşiv karnesi
-- [Banko tahminler](https://tjkdetay.com/banko-tahminler/): günün AGF bankoları, uzmanların ortak bankosu, AGF favorisinin bant bant kazanma oranı
-- [At yarışı tahmin siteleri](https://tjkdetay.com/at-yarisi-tahmin-siteleri/): tahmin sitesi seçerken bakılacak 6 ölçüt ve açık karnemiz
-- [Yapay zekâ at yarışı platformları](https://tjkdetay.com/yapay-zeka-at-yarisi-platformlari/): hazır yapay zekâ at yarışı platformları nasıl çalışır, seçerken bakılacak 7 ölçüt
-- [Jokey istatistikleri](https://tjkdetay.com/jokey-istatistikleri/) · [Antrenör istatistikleri](https://tjkdetay.com/antrenor-istatistikleri/): 2026 galibiyet ve kazanma oranları
-- Hipodrom hipodrom jokey istatistikleri: [İstanbul](https://tjkdetay.com/istanbul-jokey-istatistikleri/) · [Ankara](https://tjkdetay.com/ankara-jokey-istatistikleri/) · [İzmir](https://tjkdetay.com/izmir-jokey-istatistikleri/) · [Bursa](https://tjkdetay.com/bursa-jokey-istatistikleri/) · [Adana](https://tjkdetay.com/adana-jokey-istatistikleri/) · [Kocaeli](https://tjkdetay.com/kocaeli-jokey-istatistikleri/) · [Elazığ](https://tjkdetay.com/elazig-jokey-istatistikleri/) · [Diyarbakır](https://tjkdetay.com/diyarbakir-jokey-istatistikleri/) · [Şanlıurfa](https://tjkdetay.com/sanliurfa-jokey-istatistikleri/) · [Antalya](https://tjkdetay.com/antalya-jokey-istatistikleri/)
-- Hipodrom hipodrom antrenör istatistikleri: [İstanbul](https://tjkdetay.com/istanbul-antrenor-istatistikleri/) · [Ankara](https://tjkdetay.com/ankara-antrenor-istatistikleri/) · [İzmir](https://tjkdetay.com/izmir-antrenor-istatistikleri/) · [Bursa](https://tjkdetay.com/bursa-antrenor-istatistikleri/) · [Adana](https://tjkdetay.com/adana-antrenor-istatistikleri/) · [Kocaeli](https://tjkdetay.com/kocaeli-antrenor-istatistikleri/) · [Elazığ](https://tjkdetay.com/elazig-antrenor-istatistikleri/) · [Diyarbakır](https://tjkdetay.com/diyarbakir-antrenor-istatistikleri/) · [Şanlıurfa](https://tjkdetay.com/sanliurfa-antrenor-istatistikleri/) · [Antalya](https://tjkdetay.com/antalya-antrenor-istatistikleri/)
-- [Hız figürleri](https://tjkdetay.com/hiz-figurleri/): bugünkü atların 100 m hız figürü ve tahmini derecesi · [Jokey–at uyumu](https://tjkdetay.com/jokey-at-uyumu/): bugünkü jokeylerin bu atlarla geçmiş sonuçları · [Kilo istatistikleri](https://tjkdetay.com/kilo-istatistikleri/): kilo aralığı, apranti ve fazla kiloya göre kazanma oranları · [Gazi Koşusu kazananları](https://tjkdetay.com/gazi-kosusu/) · [Kupon hesaplama](https://tjkdetay.com/kupon-hesaplama/): 7li plase, 6lı, 5li, 4lü, 3lü ganyan tutarı · [Derece hesaplama](https://tjkdetay.com/derece-hesaplama/): derece, 100 m süresi ve par karşılaştırması · [Bütçeye göre kupon](https://tjkdetay.com/butce-kuponu/): bütçeye göre AGF kuponu · [Takip listem](https://tjkdetay.com/takip-listem/): takip edilen atlar bugün koşuyor mu · [Şampiyon atlar](https://tjkdetay.com/sampiyon-atlar/): 2026 yılının en çok kazanan İngiliz ve Arap atları, G1-G2-G3 ve Gazi Koşusu kazananları · [Takı kısaltmaları](https://tjkdetay.com/taki-kisaltmalari/): KG, DB, SKG, KUL anlamları ve takıya göre kazanma oranı, bugün takısı değişen atlar · [Pist durumu](https://tjkdetay.com/pist-durumu/): ıslak, ağır, yumuşak pistte kazananların ganyanı ve sürpriz oranı · [Yarış atının kariyeri](https://tjkdetay.com/yaris-ati-kariyeri/): yaşa ve cinsiyete göre kazanma oranları · [Kulvar analizi](https://tjkdetay.com/kulvar-analizi/): start numarasına göre kazanma oranı · [Favori analizi](https://tjkdetay.com/favori-analizi/): AGF favorisi ve sürpriz oranı · [Derece analizi](https://tjkdetay.com/derece-analizi/) · [At yarışı haberleri](https://tjkdetay.com/haberler/): TJK büyük koşu sonuçları, sezon ve yetiştiricilik haberleri, günlük · [Pist rekorları](https://tjkdetay.com/pist-rekorlari/): hipodrom, pist, mesafe ve ırka göre TJK en iyi derecesi ve 2026 kırılan rekorlar · [Kazanma farkları](https://tjkdetay.com/kazanma-farklari/): koşular kaç boyla bitiyor · [Dinlenme süresi](https://tjkdetay.com/dinlenme-suresi/): kaç gün arayla koşan at daha çok kazanıyor · [Şehir değişikliği](https://tjkdetay.com/sehir-degisikligi/): başka hipodromdan gelen atların kazanma oranı · [Kısrak istatistikleri](https://tjkdetay.com/kisrak-istatistikleri/): en çok kazanan yavru veren anneler ve anne babaları · [Jokey–antrenör ikilileri](https://tjkdetay.com/jokey-antrenor-ikilileri/) · [Geç çıkış istatistikleri](https://tjkdetay.com/gec-cikis-istatistikleri/)
-- [Kafa kafaya](https://tjkdetay.com/kafa-kafaya/): bugünkü atların önceki karşılaşmaları · [Tahmin kanıtı](https://tjkdetay.com/tahmin-kaniti/): koşu öncesi SHA-256 mühürlü ilk 4
-- Şehir yarış programları: [İstanbul](https://tjkdetay.com/istanbul-yaris-programi/) · [Ankara](https://tjkdetay.com/ankara-yaris-programi/) · [İzmir](https://tjkdetay.com/izmir-yaris-programi/) · [Bursa](https://tjkdetay.com/bursa-yaris-programi/) · [Adana](https://tjkdetay.com/adana-yaris-programi/) · [Kocaeli](https://tjkdetay.com/kocaeli-yaris-programi/) · [Elazığ](https://tjkdetay.com/elazig-yaris-programi/) · [Diyarbakır](https://tjkdetay.com/diyarbakir-yaris-programi/) · [Şanlıurfa](https://tjkdetay.com/sanliurfa-yaris-programi/) · [Antalya](https://tjkdetay.com/antalya-yaris-programi/)
-- [İstanbul at yarışı tahminleri](https://tjkdetay.com/istanbul-at-yarisi-tahminleri/) · [İstanbul at yarışı sonuçları](https://tjkdetay.com/istanbul-at-yarisi-sonuclari/)
-- [Ankara at yarışı tahminleri](https://tjkdetay.com/ankara-at-yarisi-tahminleri/) · [Ankara at yarışı sonuçları](https://tjkdetay.com/ankara-at-yarisi-sonuclari/)
-- [İzmir at yarışı tahminleri](https://tjkdetay.com/izmir-at-yarisi-tahminleri/) · [İzmir at yarışı sonuçları](https://tjkdetay.com/izmir-at-yarisi-sonuclari/)
-- [Bursa at yarışı tahminleri](https://tjkdetay.com/bursa-at-yarisi-tahminleri/) · [Bursa at yarışı sonuçları](https://tjkdetay.com/bursa-at-yarisi-sonuclari/)
-- [Adana at yarışı tahminleri](https://tjkdetay.com/adana-at-yarisi-tahminleri/) · [Adana at yarışı sonuçları](https://tjkdetay.com/adana-at-yarisi-sonuclari/)
-- [Kocaeli at yarışı tahminleri](https://tjkdetay.com/kocaeli-at-yarisi-tahminleri/) · [Kocaeli at yarışı sonuçları](https://tjkdetay.com/kocaeli-at-yarisi-sonuclari/)
-- [Elazığ at yarışı tahminleri](https://tjkdetay.com/elazig-at-yarisi-tahminleri/) · [Elazığ at yarışı sonuçları](https://tjkdetay.com/elazig-at-yarisi-sonuclari/)
-- [Diyarbakır at yarışı tahminleri](https://tjkdetay.com/diyarbakir-at-yarisi-tahminleri/) · [Diyarbakır at yarışı sonuçları](https://tjkdetay.com/diyarbakir-at-yarisi-sonuclari/)
-- [Şanlıurfa at yarışı tahminleri](https://tjkdetay.com/sanliurfa-at-yarisi-tahminleri/) · [Şanlıurfa at yarışı sonuçları](https://tjkdetay.com/sanliurfa-at-yarisi-sonuclari/)
-- [Antalya at yarışı tahminleri](https://tjkdetay.com/antalya-at-yarisi-tahminleri/) · [Antalya at yarışı sonuçları](https://tjkdetay.com/antalya-at-yarisi-sonuclari/)
-
-## Bugün (28 Kasım 2026)
-- Adana: 8 koşu, 14:30–18:00; 1. altılı 1.–6. koşular (14:30); 2. altılı 3.–8. koşular (15:30)
-- İstanbul: 9 koşu, 17:15–21:30; 1. altılı 1.–6. koşular (17:15); 2. altılı 4.–9. koşular (19:00)
-- Açık karne: 23 yarış gününde biten 354 koşunun 214'ünde kazanan ilk 4'ümüzdeydi.
-
-## Veri
-Koşu tahminleri Premium üyelere açıktır; program ve sonuçlar herkese açıktır.
-- [Tam metin (llms-full.txt)](https://tjkdetay.com/llms-full.txt)
+## Tüm sayfalar
+- Tam liste: https://tjkdetay.com/llms-full.txt
+- Site haritası: https://tjkdetay.com/sitemap.xml
