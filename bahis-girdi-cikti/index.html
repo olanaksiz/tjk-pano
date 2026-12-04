@@ -454,7 +454,7 @@ function tablo(O,key,el,ay){
   const sr=Object.entries(L).filter(([k,x])=>x[O.length-1]!=null).sort((a,b)=>a[1][O.length-1]-b[1][O.length-1]).slice(0,8);
   if(!sr.length){$(el).innerHTML='<div class="bgc-bos">Bu koşuda açık değil.</div>';return}
   const mn=sr[0][1][O.length-1];
-  $(el).innerHTML=`<table><thead><tr><th>Kombinasyon</th><th>İlk</th><th>Şimdi</th><th>Yön</th></tr></thead><tbody>`+sr.map(([k,x])=>{const a=x.find(z=>z!=null),b=x[O.length-1],c=yon(a,b);
+  $(el).innerHTML=`<table><thead><tr><th scope="col">Kombinasyon</th><th scope="col">İlk</th><th scope="col">Şimdi</th><th scope="col">Yön</th></tr></thead><tbody>`+sr.map(([k,x])=>{const a=x.find(z=>z!=null),b=x[O.length-1],c=yon(a,b);
     return`<tr><td>${k.replace('-',ay)}</td><td>${f2(a)}</td><td><b>${f2(b)}</b><span class="bgc-mb" style="width:${Math.round(mn/b*40)}px"></span></td><td><span class="bgc-ch2 ${c}">${LBL[c]}</span></td></tr>`}).join('')+'</tbody></table>';
 }
 function paraAkis(O,S){
@@ -521,7 +521,7 @@ async function sonucCek(O,S){
   const etk=n=>{if(!bz)return'';const t=[];const i=bz.ilk4.indexOf(+n);if(i>=0)t.push('İLK4·'+(i+1));if(bz.y===+n)t.push('Y');if((bz.s||[]).includes(+n))t.push('S');const q=(bz.ya||{})[n];if(q)t.push(q[0]+'/'+bz.yn+' yazdı, '+q[1]+' ilk');return t.join(' · ')};
   const rows=k.sira.slice(0,6).map(r=>{const n=r.no,a=ilk.g[n],b=sn.g[n],dp=(P1[n]||0)-(P0[n]||0),c=dp>=0.2?'up':dp<=-0.2?'dn':'';const mr=sira.indexOf(n)+1;
     return`<tr><td><span class="bgc-sr s${r.s}">${r.s}</span></td><td class="l">${n} ${esc(r.at)}</td><td>${r.gny}</td><td>${r.agf}</td><td>${O.length?f2(a)+' → '+f2(b):'–'}</td><td class="${c}">${O.length>1?(dp>0?'+':'')+dp.toFixed(1)+' puan':'–'}</td><td>${mr||'–'}.</td><td class="l" style="font-weight:500;font-size:12px">${esc(etk(n))}</td></tr>`}).join('');
-  $('bgc-snt').innerHTML=`<thead><tr><th>Sıra</th><th>At</th><th>Ganyan</th><th>AGF</th><th>Muhtemel (ilk → son)</th><th>Para</th><th>Muh. sırası</th><th>tjkdetay</th></tr></thead><tbody>${rows}</tbody>`;
+  $('bgc-snt').innerHTML=`<thead><tr><th scope="col">Sıra</th><th scope="col">At</th><th scope="col">Ganyan</th><th scope="col">AGF</th><th scope="col">Muhtemel (ilk → son)</th><th scope="col">Para</th><th scope="col">Muh. sırası</th><th scope="col">tjkdetay</th></tr></thead><tbody>${rows}</tbody>`;
   const W=k.sira[0].no,ilk3=k.sira.slice(0,3).map(x=>x.no);
   const kr=(ad,L,ust)=>{const L4=L.slice(0,ust);const hit=L4.includes(W),c=ilk3.filter(n=>L4.includes(n)).length;return`<div class="bgc-sk ${hit?'ok':'no'}"><div class="l">${ad}</div><div class="v">${hit?'Kazananı buldu':'Kazanan yok'}</div><div class="d" style="font-size:11.5px;color:var(--mu)">ilk 3'ten ${c}/3 · ${L4.join('-')||'–'}</div></div>`};
   let K='';if(O.length)K+=kr('Muhtemel ilk 4',sira,4);if(O.length>1)K+=kr('Para girenler (ilk 3)',gir,3);
@@ -571,7 +571,7 @@ async function yerelCiz(O){
   const rows=nos.map(n=>{const a=PT[n]||0,b=PY[n]||0,d=a-b,c=d>=1.5?'up':d<=-1.5?'dn':'';const ad=(isim[n]||'').replace(/\s*\([A-Z]+\)$/,'')||isimY[n]||'';
     return`<tr><td class="l">${n} ${esc(ad)}</td><td>${tg[n]?f2(tg[n]):'–'}</td><td>%${a.toFixed(1)} <small>(${RT[n]||'–'}.)</small></td><td>${yg[n]?f2(yg[n]):'–'}</td><td>%${b.toFixed(1)} <small>(${RY[n]||'–'}.)</small></td><td class="${c}">${(d>0?'+':'')+d.toFixed(1)}</td></tr>`}).join('');
   box.hidden=false;$('bgc-yrs').textContent=lbl+' · '+new Date(zt).toLocaleTimeString('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'});
-  $('bgc-yrt').innerHTML=`<thead><tr><th class="l">At</th><th>TJK ganyan</th><th>TJK pay (sıra)</th><th>${tip==='atr'?'İngiliz fiyatı':'Yerel oran'}</th><th>${tip==='atr'?'İngiliz':'Yerel'} pay (sıra)</th><th>Fark</th></tr></thead><tbody>${rows}</tbody>`;
+  $('bgc-yrt').innerHTML=`<thead><tr><th scope="col" class="l">At</th><th scope="col">TJK ganyan</th><th scope="col">TJK pay (sıra)</th><th scope="col">${tip==='atr'?'İngiliz fiyatı':'Yerel oran'}</th><th scope="col">${tip==='atr'?'İngiliz':'Yerel'} pay (sıra)</th><th scope="col">Fark</th></tr></thead><tbody>${rows}</tbody>`;
   const fz=nos.filter(n=>(PT[n]||0)-(PY[n]||0)>=1.5),az=nos.filter(n=>(PT[n]||0)-(PY[n]||0)<=-1.5);
   $('bgc-yrn').textContent=(eks.length?`⚠️ İngiliz tablosunda fiyatı olmayan at: ${eks.join(', ')} — paylar yalnız iki tarafta da fiyatı olan atlar arasında hesaplandı. `:'')+`Fark = TJK havuz payı − yerel pay (puan). Artı: Türkiye'de yerel piyasadan fazla oynanıyor${fz.length?' ('+fz.join(', ')+')':''}; eksi: yerelde daha çok oynanıyor${az.length?' ('+az.join(', ')+')':''}.${np.length?' Yerelde koşmaz: '+np.join(', ')+'.':''} `+(tip==='atr'?'İngiliz fiyatı: bahisçilerin sabit fiyatlarının ortancası (tote havuzu değil), koşu öncesi alınmış anlık görüntü; canlı değildir. Payda bahisçi kârı normalize edilmiştir.':"Yerel oran: PMU canlı ganyan (simple gagnant) muhtemeli, ~15 sn'de bir.");
 }

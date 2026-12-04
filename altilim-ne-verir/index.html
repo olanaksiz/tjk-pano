@@ -310,7 +310,7 @@
     if (top.length > 1) h += '<p class="an-aralik an-sur"><span>En sürprizli sonuçla</span><b>' + tl0(C.med / ek.p) + '</b><small>tahmini aralık ' + tl0(C.alt / ek.p) + ' – ' + tl0(C.ust / ek.p) + '</small></p>';
     if (kal.length === 1) {
       var l = a.legs[kal[0]];
-      h += '<table class="an-son"><caption>Son ayak (' + l.kosu + '. koşu): hangi at gelirse ne verir</caption><thead><tr><th>At</th><th>AGF</th><th>Tahmini ödeme</th></tr></thead><tbody>' +
+      h += '<table class="an-son"><caption>Son ayak (' + l.kosu + '. koşu): hangi at gelirse ne verir</caption><thead><tr><th scope="col">At</th><th scope="col">AGF</th><th scope="col">Tahmini ödeme</th></tr></thead><tbody>' +
         s[kal[0]].map(function(no){ var x = l.atlar.find(function(z){ return z.no === no; }) || {at: ''}; var p = sabit * agf(l, no); return '<tr><td><b>' + no + '</b> ' + x.at + '</td><td>%' + (x.agf != null ? x.agf : '?') + '</td><td>' + tl0(C.med / p) + '</td></tr>'; }).join('') + '</tbody></table>';
     } else if (biten) h += '<p class="an-bos">' + top.length.toLocaleString('tr-TR') + ' kombinasyonun hâlâ yaşıyor.</p>';
     h += '<p class="an-dip">AGF\'ye göre tahmindir, kesin değildir. 1 kombinasyon için.</p>';
