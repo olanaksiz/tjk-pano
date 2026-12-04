@@ -2,7 +2,7 @@
 
 > Türkiye at yarışları için bağımsız, Türkçe analiz sitesi: günlük yarış programı, kural tablosuyla yapay zekâ destekli tahminler (ilk 4 + sürpriz adayları), yorumcu karşılaştırması, muhtemel/AGF, galop, sonuçlar ve ikramiyeler; at, jokey, antrenör ve hipodrom istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-Üretim tarihi: 04.12.2026. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
+Üretim tarihi: 05.12.2026. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
 
 Yöntem: her koşudaki her at aynı kural tablosuyla puanlanır (HP, son koşular, derece, kilo, sınıf, pist/mesafe uyumu, idman, jokey); puan sırasından "ilk 4" ve "sürpriz adayları" çıkar. Yorumcu Borsası, günün yorumcularının hangi atı kaçıncı sıradan yazdığını, geçmiş isabetlerine göre "güçlü yorumcu" karnesini ve canlı muhtemel para hareketini gösterir.
 
@@ -241,10 +241,10 @@ Bölümler: Bugün Kocaeli'nde yarış var mı? · Son yarış günü: 10 Kasım
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### at yarışı tahminleri: İzmir ve Antalya | TJK Detay
+### at yarışı tahminleri: İstanbul ve Adana | TJK Detay
 URL: https://tjkdetay.com/kosular/
-Açıklama: İzmir ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
-Bölümler: İzmir İzmir Şirinyer Hipodromu · 8 koşu · Antalya Antalya Hipodromu · 7 koşu
+Açıklama: İstanbul ve Adana at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
+Bölümler: İstanbul Veliefendi Hipodromu · 8 koşu · Adana Adana Yeşiloba Hipodromu · 7 koşu
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -255,10 +255,10 @@ Bölümler: Muhtemel ganyan · AGF
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### İzmir ve Antalya TJK yarış programı | tjkdetay
+### İstanbul ve Adana TJK yarış programı | tjkdetay
 URL: https://tjkdetay.com/program/
-Açıklama: İzmir ve Antalya TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
-Bölümler: İzmir İzmir Şirinyer Hipodromu · Antalya Antalya Hipodromu
+Açıklama: İstanbul ve Adana TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
+Bölümler: İstanbul Veliefendi Hipodromu · Adana Adana Yeşiloba Hipodromu
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/bulten/, https://tjkdetay.com/sonuclar/
 
@@ -548,7 +548,7 @@ Bölümler: 10 Kasım 2026 Kocaeli sonuçları · 3 Kasım 2026 Kocaeli sonuçla
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### Koşu raporu 4 Aralık 2026 | tjkdetay
+### Koşu raporu 5 Aralık 2026 | tjkdetay
 URL: https://tjkdetay.com/kosu-raporu/
 Açıklama: koşu raporları: çekirdek 4 at, sürpriz, yorumcu sinyalleri, jokey, orijin, start, sabit ganyan ve muhtemel.
 Son içerik değişikliği: 2026-12-04
@@ -563,8 +563,8 @@ Son içerik değişikliği: 2026-12-04
 
 ### At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi
 URL: https://tjkdetay.com/sonuclar/
-Açıklama: İzmir ve Antalya at yarışı sonuçları: ganyan, ikili, sıralı ikili, sıralı üçlü, tabela, 6'lı, 5'li, 4'lü ve 3'lü ganyan ödemeleri.
-Bölümler: İzmir · Antalya
+Açıklama: İstanbul ve Adana at yarışı sonuçları: ganyan, ikili, sıralı ikili, sıralı üçlü, tabela, 6'lı, 5'li, 4'lü ve 3'lü ganyan ödemeleri.
+Bölümler: İstanbul · Adana
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -1517,7 +1517,7 @@ Bölümler: Ayrıntılar · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-04
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-## Gün arşivi (99 sayfa)
+## Gün arşivi (100 sayfa)
 Ne işe yarar: Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır.
 Güncelleme sıklığı: Arşiv; gün kapandıktan sonra değişmez.
 
