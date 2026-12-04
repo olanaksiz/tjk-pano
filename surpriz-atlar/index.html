@@ -5,8 +5,8 @@
 /* VOICE work · IDEA borsa ekranının "sürpriz hisseler" sayfası · PICTURE sıra matrisi: her sürpriz at için 1–4. sıra hücreleri
    COLOUR gece zemini, turuncu vurgu #ff9f1a, kırmızı güçlü #ff3b3b · TYPE Barlow Condensed + Inter + JetBrains Mono · LAYOUT tek kolon, koşu saati sırası */
 :root{--bg:#0b1015;--pan:#111922;--pan2:#16202b;--ink:#e6edf3;--mut:#8b98a5;--line:#1f2b37;--or:#ff9f1a;--rd:#ff3b3b;--k:#3b82f6}
-:root[data-theme=light]{--bg:#f4f6f8;--pan:#fff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--or:#c76a00;--rd:#c62828;--k:#1d4ed8}
-@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f6f8;--pan:#fff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--or:#c76a00;--rd:#c62828;--k:#1d4ed8}}
+:root[data-theme=light]{--bg:#f4f6f8;--pan:#fff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--or:#9a5200;--rd:#c62828;--k:#1d4ed8}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f6f8;--pan:#fff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--or:#9a5200;--rd:#c62828;--k:#1d4ed8}}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
 .band{padding-block:clamp(16px,2.5vw,28px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
@@ -20,7 +20,7 @@ h1{font:800 clamp(30px,4.5vw,44px)/1 "Barlow Condensed",sans-serif;margin:0}
 .nums b{display:block;font:700 24px "JetBrains Mono",monospace}.nums span{font-size:12px;color:var(--mut)}
 .fl{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 .fl button{font:600 13px Inter;padding:8px 12px;border-radius:7px;border:1px solid var(--line);background:var(--pan);color:var(--ink);cursor:pointer;min-height:40px}
-.fl button[aria-pressed=true]{background:var(--or);color:#111;border-color:var(--or)}
+.fl button[aria-pressed=true]{background:var(--or);color:#fff;border-color:var(--or)}
 .race{background:var(--pan);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
 .rh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 12px;background:var(--pan2)}
 .rh h2{font:800 22px/1 "Barlow Condensed",sans-serif;margin:0}
@@ -42,22 +42,22 @@ h1{font:800 clamp(30px,4.5vw,44px)/1 "Barlow Condensed",sans-serif;margin:0}
 .empty{padding:10px 12px;color:var(--mut);font-size:13px}
 @media(max-width:640px){.hz{grid-template-columns:repeat(4,minmax(0,1fr))}.hz .at{grid-column:1/-1}.hz .cnt{display:none}.hz.h .lbl{display:none}}
 .gl{display:inline-block;font:700 12px "JetBrains Mono",monospace;padding:2px 6px;border-radius:4px;background:var(--pan2);margin:3px 0}
-.gl.g{background:#16a34a;color:#fff;animation:pb 1s steps(2) infinite}.gl.c{background:#dc2626;color:#fff;animation:pb 1s steps(2) infinite}@keyframes pb{50%{opacity:.25}}
-.hz:has(.gl.g){box-shadow:inset 5px 0 #16a34a}.hz:has(.gl.c){box-shadow:inset 5px 0 #dc2626}
+.gl.g{background:#15803d;color:#fff;animation:pb 1s steps(2) infinite}.gl.c{background:#b91c1c;color:#fff;animation:pb 1s steps(2) infinite}@keyframes pb{50%{opacity:.7}}
+.hz:has(.gl.g){box-shadow:inset 5px 0 #15803d}.hz:has(.gl.c){box-shadow:inset 5px 0 #b91c1c}
 @media(prefers-reduced-motion:reduce){.gl.g,.gl.c{animation:none}}
 .gl.fl{animation:fl 1.2s ease-out}@keyframes fl{0%{box-shadow:0 0 0 4px #f5c400}100%{box-shadow:0 0 0 0 transparent}}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pl 1.4s infinite}@keyframes pl{50%{opacity:.2}}
 .kb{display:inline-block;font:700 11px Inter;padding:2px 6px;border-radius:4px;margin:2px 0}.kk{background:var(--k);color:#fff}.ks{background:var(--rd);color:#fff}.kn{background:var(--pan2);color:var(--mut)}
 .jt{display:inline-block;font:700 10.5px Inter;padding:1px 5px;border-radius:4px;background:#f5c400;color:#111;margin-left:4px}.jt.gz{background:#c084fc}
-.cmp{display:flex;flex-wrap:wrap;gap:4px 16px;padding:6px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}.cmp b{color:var(--ink)}.cmp .cw{color:#3b82f6;font-weight:600}
+.cmp{display:flex;flex-wrap:wrap;gap:4px 16px;padding:6px 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}.cmp b{color:var(--ink)}.cmp .cw{color:var(--k);font-weight:600}
 .biz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:10px 12px;background:rgba(59,130,246,.07);border-top:1px solid var(--line);border-bottom:2px solid var(--k)}
 .bc{background:var(--pan);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
 .bc h4{margin:0 0 6px;font:800 15px "Barlow Condensed",sans-serif;letter-spacing:.01em}
-.bc p{margin:0 0 6px;font-size:12.5px;line-height:1.35}.bc small{color:var(--mut)}.bc small b{color:#f5c400}
-.bc .cw{color:#3b82f6;font-weight:700;font-size:11px}.bc .cy{color:var(--or);font-weight:700;font-size:11px}.bc .ko{color:var(--rd);font-size:11px}
+.bc p{margin:0 0 6px;font-size:12.5px;line-height:1.35}.bc small{color:var(--mut)}.bc small b{color:var(--or)}
+.bc .cw{color:var(--k);font-weight:700;font-size:11px}.bc .cy{color:var(--or);font-weight:700;font-size:11px}.bc .ko{color:var(--rd);font-size:11px}
 @media(max-width:700px){.biz{grid-template-columns:minmax(0,1fr)}}
 .pya{display:inline-block;font:700 11px "JetBrains Mono",monospace;padding:2px 6px;border-radius:4px;background:#f5c400;color:#111;margin:3px 4px 3px 0}
-.yfv{display:inline-block;font:700 11px "JetBrains Mono",monospace;padding:2px 6px;border-radius:4px;background:#ef4444;color:#fff;margin:3px 4px 3px 0;animation:yfv 1s steps(2,start) infinite}
+.yfv{display:inline-block;font:700 11px "JetBrains Mono",monospace;padding:2px 6px;border-radius:4px;background:#b91c1c;color:#fff;margin:3px 4px 3px 0;animation:yfv 1s steps(2,start) infinite}
 @keyframes yfv{to{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.yfv{animation:none}}
 section.race.now{outline:3px solid #f5c400;outline-offset:4px;scroll-margin-top:12px}
@@ -125,4 +125,4 @@ window.__rp=()=>paint(window.__M||init);paint(init);tick();setInterval(tick,1000
 
 }
 </script>
-<footer><div class="kap ai-kaynak" style="font-size:12px;opacity:.75;padding:6px 16px">AI ve makine okunabilir içerikler: <a href="/llms.txt">AI İçerik Rehberi</a> · <a href="/llms-full.txt">Tam AI Dokümantasyonu</a> · <a href="/sitemap.xml">XML Site Haritası</a> · TJK Detay, Türkiye Jokey Kulübü ile resmî bağlantısı olmayan bağımsız bir sitedir.</div></footer></body></html>
+<footer><div class="kap ai-kaynak" style="font-size:12px;padding:6px 16px">AI ve makine okunabilir içerikler: <a style="text-decoration:underline" href="/llms.txt">AI İçerik Rehberi</a> · <a style="text-decoration:underline" href="/llms-full.txt">Tam AI Dokümantasyonu</a> · <a style="text-decoration:underline" href="/sitemap.xml">XML Site Haritası</a> · TJK Detay, Türkiye Jokey Kulübü ile resmî bağlantısı olmayan bağımsız bir sitedir.</div></footer></body></html>

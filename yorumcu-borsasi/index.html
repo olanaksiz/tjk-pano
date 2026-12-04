@@ -6,12 +6,12 @@
 /* VOICE work: canlı borsa ekranı, yoğun ve okunaklı
    IDEA borsa terminali: her at bir hisse; değeri = yazan yorumcu oranı, tur tur grafik, ▲▼ değişim
    PICTURE her koşu bir "piyasa paneli": tüm atlar satır satır, büyük oran, mini çizgi grafik, değişim oku
-   COLOUR gece zemini #0b1015, mürekkep #e6edf3, yükseliş yeşili #22c55e, düşüş kırmızısı #ef4444, sarı vurgu #f5c400
+   COLOUR gece zemini #0b1015, mürekkep #e6edf3, yükseliş yeşili #22c55e, düşüş kırmızısı #b91c1c, sarı vurgu #f5c400
    TYPE Barlow Condensed başlık + Inter metin + JetBrains Mono rakam
    LAYOUT laptop: üst bant + şerit, altında 2 kolon panel; telefon: tek kolon panel */
-:root{--bg:#0b1015;--pan:#111922;--pan2:#16202b;--ink:#e6edf3;--mut:#8b98a5;--line:#1f2b37;--up:#22c55e;--dn:#ef4444;--hi:#f5c400;--k:#3b82f6}
-:root[data-theme=light]{--bg:#f4f6f8;--pan:#ffffff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--up:#15803d;--dn:#c62828;--hi:#a37f00;--k:#1d4ed8}
-@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f6f8;--pan:#ffffff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--up:#15803d;--dn:#c62828;--hi:#a37f00;--k:#1d4ed8}}
+:root{--bg:#0b1015;--pan:#111922;--pan2:#16202b;--ink:#e6edf3;--mut:#8b98a5;--line:#1f2b37;--up:#22c55e;--dn:#b91c1c;--hi:#f5c400;--k:#3b82f6}
+:root[data-theme=light]{--bg:#f4f6f8;--pan:#ffffff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--up:#15803d;--dn:#c62828;--hi:#7a5f00;--k:#1d4ed8}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f4f6f8;--pan:#ffffff;--pan2:#eef1f4;--ink:#0f1720;--mut:#5b6672;--line:#dfe4ea;--up:#15803d;--dn:#c62828;--hi:#7a5f00;--k:#1d4ed8}}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
 .band{padding-block:clamp(16px,2.5vw,30px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
@@ -45,7 +45,7 @@ h1{font:800 clamp(30px,4.5vw,46px)/1 "Barlow Condensed",sans-serif;margin:0}
 .ph h3{font:700 22px/1 "Barlow Condensed",sans-serif;margin:0}
 .ph .m{font-size:12px;color:var(--mut)}
 .lab{font:700 11px Inter;padding:3px 7px;border-radius:4px;color:#fff}
-.AZ{background:#16a34a}.ORTA{background:#a16207}.ÇOK{background:#dc2626}
+.AZ{background:#15803d}.ORTA{background:#a16207}.ÇOK{background:#b91c1c}
 .kr{padding:6px 12px;font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--line)}
 .kr b{color:var(--ink)}.kr .w{color:var(--dn)}
 .hd,.tk{display:grid;grid-template-columns:30px minmax(0,1fr) 92px 66px 62px 40px;gap:8px;align-items:center;padding:6px 12px}
@@ -53,7 +53,7 @@ h1{font:800 clamp(30px,4.5vw,46px)/1 "Barlow Condensed",sans-serif;margin:0}
 .hd span:nth-child(n+3){text-align:right}
 .tk{border-bottom:1px solid var(--line);cursor:pointer}
 .tk:hover{background:var(--pan2)}
-.tk.z{opacity:.42}
+.tk.z{opacity:.88}
 .tk.ko{opacity:.3;text-decoration:line-through}
 .tk.win{box-shadow:inset 3px 0 var(--hi)}
 .no{width:28px;height:24px;line-height:24px;text-align:center;border-radius:4px;background:var(--pan2);border:1px solid var(--line);font:700 13px "JetBrains Mono",monospace}
@@ -90,7 +90,7 @@ td.r,th.r{text-align:right;font-family:"JetBrains Mono",monospace}
 .leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mut);margin-top:8px}
 .tk2{display:grid;grid-template-columns:34px 30px minmax(0,1.1fr) minmax(0,2fr);gap:10px;align-items:center;padding:7px 12px;border-bottom:1px solid var(--line);cursor:pointer}
 .tk2:hover{background:var(--pan2)}
-.tk2.z{opacity:.4}.tk2.ko{opacity:.3;text-decoration:line-through}.tk2.win{box-shadow:inset 4px 0 var(--hi)}
+.tk2.z{opacity:.88}.tk2.ko{opacity:.3;text-decoration:line-through}.tk2.win{box-shadow:inset 4px 0 var(--hi)}
 .rn{font:800 22px/1 "Barlow Condensed",sans-serif;text-align:center}
 .vb{position:relative;height:30px;background:var(--pan2);border-radius:6px;overflow:hidden}
 .vb i{position:absolute;inset:0 auto 0 0;border-radius:6px}
@@ -123,11 +123,11 @@ td.r,th.r{text-align:right;font-family:"JetBrains Mono",monospace}
 .gc{display:flex;align-items:center;gap:8px;border-radius:8px;padding:6px 10px;color:#111;font-weight:700;font-size:13px}
 .gc small{font:600 11.5px "JetBrains Mono",monospace;opacity:.85}
 .gch{display:inline-block;border-radius:4px;padding:1px 6px;color:#111;font:700 11.5px Inter;margin:1px 3px 1px 0;white-space:nowrap}
-.tk2.ob{border-left:6px solid #16a34a;background:linear-gradient(90deg,rgba(22,163,74,.22),transparent 60%)}
-.obb{display:inline-block;font:800 11.5px Inter;padding:3px 8px;border-radius:4px;background:#16a34a;color:#fff;margin-left:6px}
-.alarm.g{border-color:#16a34a}.alarm.g h3{color:#22c55e}
+.tk2.ob{border-left:6px solid #15803d;background:linear-gradient(90deg,rgba(22,163,74,.22),transparent 60%)}
+.obb{display:inline-block;font:800 11.5px Inter;padding:3px 8px;border-radius:4px;background:#15803d;color:#fff;margin-left:6px}
+.alarm.g{border-color:#15803d}.alarm.g h3{color:#15803d}
 .tekw{margin-top:8px;padding:6px 8px;border-radius:6px;background:rgba(255,59,59,.14);border:1px solid #ff3b3b;font-size:12.5px}
-.tekw b{color:#ff6b6b}
+.tekw b{color:#c62828}
 .nx{max-width:900px;border:2px solid var(--k);border-radius:14px;padding:10px;margin:12px 0;background:var(--pan)}
 .nx>h3{margin:2px 4px 8px;font:800 24px/1.1 "Barlow Condensed",sans-serif;color:var(--k)}
 .nt{max-width:900px;background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:12px 0}
@@ -143,7 +143,7 @@ td.r,th.r{text-align:right;font-family:"JetBrains Mono",monospace}
 .alarm li.gb{animation:yan 1.1s ease-in-out infinite;border-left:4px solid #ff3b3b;padding-left:6px;border-radius:4px}
 @media(prefers-reduced-motion:reduce){.alarm li.gb{animation:none}}
 .pg{display:inline-block;font:700 11px Inter;padding:2px 6px;border-radius:4px;margin-left:6px}
-.pg.g{background:#16a34a;color:#fff}.pg.c{background:#dc2626;color:#fff}
+.pg.g{background:#15803d;color:#fff}.pg.c{background:#b91c1c;color:#fff}
 .fvt{width:100%;border-collapse:collapse;font-size:13px}
 .fvt td,.fvt th{padding:6px 6px;border-bottom:1px solid var(--line);vertical-align:top}
 .fvt th{color:var(--mut);font-weight:600;text-align:left;white-space:nowrap}
@@ -176,7 +176,7 @@ td.r,th.r{text-align:right;font-family:"JetBrains Mono",monospace}
 <main class="band"><div class="wrap">
   <div class="bar0"><div class="tabs" id="tabs"></div><div class="tg2" id="mode"><button data-m="all" aria-pressed="true">Tüm atlar</button><button data-m="yaz">Yalnız yazılanlar</button></div></div>
   <div class="upd" id="upd"></div>
-  <div class="leg"><span>Atlar en çok yazılandan en aza sıralı. Renk: <b style="color:#f5c400">1.</b> · <b style="color:#3b82f6">2.</b> · <b style="color:#22c55e">3.</b> · <b style="color:#a855f7">4.</b> · <b style="color:#f97316">5.</b> en çok yazılan</span><span>Çubuk: atı yazan yorumcu sayısı</span><span>"1. sıra": kaç yorumcu birinci yazdı</span><span class="up">▲ son turda arttı</span><span>Bizim kural ilk 4 ve sürprizlerimiz yalnız her panelin üstündeki "Kural" satırında; at satırları yalnız yorumcu verisi</span><span>G: muhtemel ganyan · <b style="color:#16a34a">💰 para girdi</b> (ganyan %15+ düştü) · <b style="color:#dc2626">para çıktı</b> (%15+ yükseldi)</span><span>Soluk: hiç yazılmayan</span></div>
+  <div class="leg"><span>Atlar en çok yazılandan en aza sıralı. Renk: <b style="color:#f5c400">1.</b> · <b style="color:#3b82f6">2.</b> · <b style="color:#15803d">3.</b> · <b style="color:#a855f7">4.</b> · <b style="color:#f97316">5.</b> en çok yazılan</span><span>Çubuk: atı yazan yorumcu sayısı</span><span>"1. sıra": kaç yorumcu birinci yazdı</span><span class="up">▲ son turda arttı</span><span>Bizim kural ilk 4 ve sürprizlerimiz yalnız her panelin üstündeki "Kural" satırında; at satırları yalnız yorumcu verisi</span><span>G: muhtemel ganyan · <b style="color:#15803d">💰 para girdi</b> (ganyan %15+ düştü) · <b style="color:#b91c1c">para çıktı</b> (%15+ yükseldi)</span><span>Soluk: hiç yazılmayan</span></div>
   <div class="nx" id="nx" hidden></div><div class="nt" id="fv"></div><div class="nt" id="nt"></div><div class="alarm g" id="alarm0" hidden></div><div class="gy" id="gy" hidden></div><div class="alarm" id="alarm" hidden></div><div class="alarm o" id="alarm2" hidden></div><div class="sx" id="sx"></div><div class="grid" id="grid" style="margin-top:12px"></div>
 </div></main>
 
@@ -257,7 +257,7 @@ const al=document.getElementById('alarm');
 if(oz.length){al.hidden=false;al.innerHTML=`<h3>⚠ Güçlü yorumcunun ilk 3'üne yazdığı, çoğunluğun yazmadığı ${oz.length} at</h3><p class="sub" style="margin:0 0 6px">Kural: ★ güçlü yorumcu (en az 10 koşuda %60+) bu atı ilk 3'ünde vermiş, toplam yazan en fazla 4 yorumcu. Tıklayınca koşuya gider.</p><ul style="margin:0;padding-left:18px">${oz.map(({k,a})=>`<li data-h="${k.hip}">${esc(H[k.hip])} ${k.no}. koşu · <b>${esc(a.no)} ${esc(a.ad)}</b> · ${a.guclu.map(([n,s])=>gch(n,s)+' sıra').join(' ')} · toplam ${a.yaz} yorumcu${a.kural?' · '+(a.kural==='S'?'bizde sürpriz':'bizde '+a.kural):''}</li>`).join('')}</ul>`;al.addEventListener('click',e=>{const l=e.target.closest('li');if(l)document.getElementById('h-'+l.dataset.h)?.scrollIntoView({behavior:'smooth'})})}
 const ob=K.flatMap(k=>k.atlar.filter(a=>a.oybir).map(a=>({k,a}))).sort((x,y)=>y.a.f1/y.k.N-x.a.f1/x.k.N||y.a.f1-x.a.f1);
 const a0=document.getElementById('alarm0');
-if(ob.length){a0.hidden=false;a0.innerHTML=`<h3>🏆 Oybirliği atları: ${ob.length}</h3><p class="sub" style="margin:0 0 6px">En çok 1. sıraya yazılandan başlayarak. Kural: yorumcuların %85'i ve fazlası yazmış, en az %45'i 1. sıraya koymuş. Tek / banko adayları. Tıklayınca koşuya gider.</p><ul style="margin:0;padding-left:18px">${ob.map(({k,a})=>`<li data-h="${k.hip}"><b style="font-family:'JetBrains Mono',monospace;color:#22c55e">${a.f1}/${k.N} 1. sıra (%${Math.round(100*a.f1/k.N)})</b> · ${esc(H[k.hip])} ${k.no}. koşu · <b>${esc(a.no)} ${esc(a.ad)}</b> · ${a.yaz}/${k.N} yazdı${a.kural?' · bizde '+(a.kural==='S'?'sürpriz':a.kural):' · bizde kural listesinde yok'}${k.cins.includes('Maiden')?' · maiden':''}</li>`).join('')}</ul>`;a0.addEventListener('click',e=>{const l=e.target.closest('li');if(l)document.getElementById('h-'+l.dataset.h)?.scrollIntoView({behavior:'smooth'})})}
+if(ob.length){a0.hidden=false;a0.innerHTML=`<h3>🏆 Oybirliği atları: ${ob.length}</h3><p class="sub" style="margin:0 0 6px">En çok 1. sıraya yazılandan başlayarak. Kural: yorumcuların %85'i ve fazlası yazmış, en az %45'i 1. sıraya koymuş. Tek / banko adayları. Tıklayınca koşuya gider.</p><ul style="margin:0;padding-left:18px">${ob.map(({k,a})=>`<li data-h="${k.hip}"><b style="font-family:'JetBrains Mono',monospace;color:#15803d">${a.f1}/${k.N} 1. sıra (%${Math.round(100*a.f1/k.N)})</b> · ${esc(H[k.hip])} ${k.no}. koşu · <b>${esc(a.no)} ${esc(a.ad)}</b> · ${a.yaz}/${k.N} yazdı${a.kural?' · bizde '+(a.kural==='S'?'sürpriz':a.kural):' · bizde kural listesinde yok'}${k.cins.includes('Maiden')?' · maiden':''}</li>`).join('')}</ul>`;a0.addEventListener('click',e=>{const l=e.target.closest('li');if(l)document.getElementById('h-'+l.dataset.h)?.scrollIntoView({behavior:'smooth'})})}
 const sr=K.flatMap(k=>k.atlar.filter(a=>a.ilk1sur&&!a.kosmaz).map(a=>({k,a})));
 const a2=document.getElementById('alarm2');
 if(sr.length){a2.hidden=false;a2.innerHTML=`<h3>⚡ Az yazılan atı 1. sıraya yazanlar: ${sr.length} at</h3><p class="sub" style="margin:0 0 6px">Kural: at en fazla 3 yorumcuda var (ya da yazanların %12'si) ama en az biri onu 1. sıraya koymuş. Tıklayınca koşuya gider.</p><ul style="margin:0;padding-left:18px">${sr.map(({k,a})=>{const gg=a.yazanlar.filter(([n])=>GM[n]);return `<li data-h="${k.hip}" class="${gg.length?'gb':''}">${gg.length?'<span class="ozb">★ GÜÇLÜ YORUMCU DE YAZDI</span> ':''}${esc(H[k.hip])} ${k.no}. koşu · <b>${esc(a.no)} ${esc(a.ad)}</b> · 1. sıraya: ${a.birinci.map(n=>nm(n)).join(', ')}${gg.length?' · güçlü: '+gg.map(([n,s])=>gch(n,s)).join(' '):''} · toplam ${a.yaz}/${k.N} yorumcu${a.kural?' · '+(a.kural==='S'?'bizde sürpriz':'bizde '+a.kural):''}</li>`}).join('')}</ul>`;a2.addEventListener('click',e=>{const l=e.target.closest('li');if(l)document.getElementById('h-'+l.dataset.h)?.scrollIntoView({behavior:'smooth'})})}
@@ -268,4 +268,4 @@ const bar=(lab,pct,col)=>`<div class="mt"><div><span>${lab}</span><b>${Math.roun
 return `<div class="yk" style="${GM[y.ad]?'border:2px solid '+GM[y.ad]:''}"><h4><span>${GM[y.ad]?gch(y.ad):esc(y.ad)}${st?'<span class="st">★ Güçlü</span>':''}${!k?'<span class="st nw">yeni</span>':''}</span><small>${esc(y.kaynak)}</small></h4><div class="mt"><div><span>Bugün yazdığı</span><b>${esc(y.hip.join(', '))} · ${y.kosu} koşu</b></div></div>${k?bar('Kazananı ilk 3 atında verdi',i3,i3>=60?'var(--up)':i3>=45?'#f5c400':'var(--dn)')+bar('1. sıraya yazdığı at kazandı',i1,'#3b82f6'):'<div class="mt"><div><span>Karne</span><b>henüz sonuç yok</b></div></div>'}${(y.tek||[]).length?`<div class="tekw"><b>⚠ TEK attığı ${y.tek.length} koşu:</b> ${y.tek.sort((a,b)=>a[0].localeCompare(b[0])||a[1]-b[1]).map(([hp,no,at,ad])=>`${esc(hp)} ${no}. koşu · <b>${esc(at)} ${esc(ad)}</b>`).join(' · ')}</div>`:''}</div>`}).join('');
 }
 </script>
-<footer><div class="kap ai-kaynak" style="font-size:12px;opacity:.75;padding:6px 16px">AI ve makine okunabilir içerikler: <a href="/llms.txt">AI İçerik Rehberi</a> · <a href="/llms-full.txt">Tam AI Dokümantasyonu</a> · <a href="/sitemap.xml">XML Site Haritası</a> · TJK Detay, Türkiye Jokey Kulübü ile resmî bağlantısı olmayan bağımsız bir sitedir.</div></footer></body></html>
+<footer><div class="kap ai-kaynak" style="font-size:12px;padding:6px 16px">AI ve makine okunabilir içerikler: <a style="text-decoration:underline" href="/llms.txt">AI İçerik Rehberi</a> · <a style="text-decoration:underline" href="/llms-full.txt">Tam AI Dokümantasyonu</a> · <a style="text-decoration:underline" href="/sitemap.xml">XML Site Haritası</a> · TJK Detay, Türkiye Jokey Kulübü ile resmî bağlantısı olmayan bağımsız bir sitedir.</div></footer></body></html>
