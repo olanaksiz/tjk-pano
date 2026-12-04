@@ -1,0 +1,51 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Degisen sayfalari Bing/IndexNow'a bildir
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          sleep 120
+          python3 - <<'PY'
+          import os, subprocess, json, urllib.request
+          KEY = "d8cf14647085d0088feb0d998410c616"
+          HOST = "tjkdetay.com"
+          b, a = os.environ["BEFORE"], os.environ["AFTER"]
+          try:
+              out = subprocess.check_output(["git", "diff", "--name-only", b, a], text=True)
+          except Exception:
+              out = subprocess.check_output(["git", "show", "--name-only", "--pretty=", a], text=True)
+          KAPALI = ("admin/", "uye-ol/", "abonelik-iptal/", "takip-listem/", "davet/", "data/", "assets/", ".github/")
+          urls = []
+          for f in out.split():
+              if f.startswith(KAPALI):
+                  continue
+              if f.endswith("index.html"):
+                  p = f[:-len("index.html")]
+              elif f.endswith((".txt", ".xml")) and "/" not in f.strip("/") or f.startswith(("llms/", "sitemaps/")):
+                  p = f
+              else:
+                  continue
+              urls.append(f"https://{HOST}/{p}")
+          urls = sorted(set(urls))[:10000]
+          print(len(urls), "adres")
+          if not urls:
+              raise SystemExit(0)
+          body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=60); print("IndexNow:", r.status)
+          except urllib.error.HTTPError as e:
+              print("IndexNow hata:", e.code, e.read()[:300]); raise SystemExit(1)
+          PY
