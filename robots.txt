@@ -1,5 +1,48 @@
+# tjkdetay.com robots.txt — 04.12.2026
+# Herkese açık analiz, program, sonuç ve istatistik sayfaları arama motorlarına ve yapay zekâ arama sistemlerine açıktır.
+# Yönetim, üyelik ve kişisel sayfalar kapalıdır. AI içerik rehberi: https://tjkdetay.com/llms.txt
+
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /uye-ol/
+Disallow: /abonelik-iptal/
+Disallow: /takip-listem/
+Disallow: /davet/
+
+# Arama motorları
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /uye-ol/
+Disallow: /abonelik-iptal/
+Disallow: /takip-listem/
+Disallow: /davet/
+
+# Yapay zekâ arama ve kullanıcı isteğiyle getirme (görünürlük için açık)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /uye-ol/
+Disallow: /abonelik-iptal/
+Disallow: /takip-listem/
+Disallow: /davet/
+
+# Model eğitimi tarayıcıları (açık; kapatmak için Disallow: / yapılır)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /uye-ol/
+Disallow: /abonelik-iptal/
+Disallow: /takip-listem/
+Disallow: /davet/
 
 Sitemap: https://tjkdetay.com/sitemap.xml

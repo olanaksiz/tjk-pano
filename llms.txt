@@ -1,31 +1,63 @@
 # TJK Detay (tjkdetay.com)
 
-> Türkiye Jokey Kulübü (TJK) at yarışları için Türkçe analiz sitesi. Her koşu aynı kural tablosuyla puanlanır (ilk 4 + sürpriz adayları); 50'ye yakın yorumcunun tahminleri toplanıp "Yorumcu Borsası"nda karşılaştırılır; sonuçlar ve açık karne her gün yayımlanır. Bilgi amaçlıdır, bahis tavsiyesi değildir. 18+. Son güncelleme: 04.12.2026.
+> Türkiye at yarışları için bağımsız, Türkçe analiz sitesi: günlük yarış programı, kural tablosuyla yapay zekâ destekli tahminler (ilk 4 + sürpriz adayları), yorumcu karşılaştırması, muhtemel/AGF, galop, sonuçlar ve ikramiyeler; at, jokey, antrenör ve hipodrom istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-## Ana bölümler
-- [Yorumcu Borsası](https://tjkdetay.com/yorumcu-borsasi/): TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
-- [Sürpriz Atlar](https://tjkdetay.com/surpriz-atlar/): TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu v
-- [Favori Atlar](https://tjkdetay.com/favori-atlar/): TJK favori atlar: her koşuda en çok yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, k
-- [Günlük Program](https://tjkdetay.com/program/): 4 Aralık 2026 İzmir ve Antalya TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
-- [Sonuçlar](https://tjkdetay.com/sonuclar/): 28 Kasım 2026 Adana ve İstanbul at yarışı sonuçları: ganyan, ikili, sıralı ikili, sıralı üçlü, tabela, 6'lı, 5'li, 4'lü ve 3'lü ganyan ödemeleri.
-- [Koşular](https://tjkdetay.com/kosular/): 4 Aralık 2026 İzmir ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
-- [Yapay Zeka At Yarışı Tahminleri](https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/): TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
-- [Altılı Ganyan Tahminleri](https://tjkdetay.com/altili-ganyan-tahminleri/): 28 Kasım 2026 altılı ganyan tahminleri: Adana 1. altılı, Adana 2. altılı, İstanbul 1. altılı, İstanbul 2. altılı.
-- [Altılı Ganyan Sonuçları](https://tjkdetay.com/altili-ganyan-sonuclari/): 27 Kasım 2026 altılı ganyan sonuçları ve ikramiyeleri; son 30 günün bütün altılı ödemeleri ve 2026'nın en yüksek ikramiyeleri. Kaynak TJK.
-- [Tahmin Kanıtı (karne)](https://tjkdetay.com/tahmin-kaniti/): TJK Detay ilk 4 tahminlerini koşudan önce SHA-256 ile mühürler, koşu bitince açıklar. Tahminin sonradan değiştirilmediğini kendin doğrula.
-- [Başarılı Tahminler](https://tjkdetay.com/basarili-tahminler/): Koşudan önce yayımladığımız altılı, 7'li, 5'li ve 3'lü kuponlardan tutanlar, TJK kesin ikramiyeleri ve kazanan atlarıyla tarih tarih liste.
-- [Muhtemel ve AGF](https://tjkdetay.com/muhtemel-agf/): 28 Kasım 2026 Adana ve İstanbul at yarışları için koşu öncesi son muhtemel ganyan oranları ve AGF yüzdeleri, koşu koşu sıralı.
-- [Hipodromlar](https://tjkdetay.com/hipodromlar/): Türkiye'deki 10 hipodrom: Veliefendi, Ankara 75. Yıl, İzmir Şirinyer, Bursa, Adana, Kocaeli, Elazığ, Diyarbakır, Şanlıurfa, Antalya.
-- [Jokey İstatistikleri](https://tjkdetay.com/jokey-istatistikleri/): 2026 TJK jokey istatistikleri: galibiyet, 2.-3.lük, kazanma ve ilk 3 oranları; İstanbul, Ankara, İzmir, Bursa, Adana ve diğer hipodromlarda en başarılı…
-- [Rehber](https://tjkdetay.com/rehber/): At yarışı rehberi: altılı ganyan nasıl oynanır, AGF nasıl okunur, koşu cinsleri, handikap puanı, idman dereceleri ve pist türleri üzerine özgün yazılar.
-- [Sözlük](https://tjkdetay.com/sozluk/): At yarışı sözlüğü: ganyan, AGF, eküri, apranti, handikap puanı ve 124 terimin kısa, anlaşılır tanımı. Örnekli ve sık sorulan sorularla.
-- [Hakkımızda](https://tjkdetay.com/hakkimizda/): TJK Detay'ın koşu analiz yöntemi: kural tablosu, ilk 4, yorumcu favorisi, sürpriz listesi ve sürpriz olasılığı. Bilgi amaçlıdır, bahis tavsiyesi değildir.
+Bu dosyanın üretim tarihi: 04.12.2026. Yarış tarihi ile sayfanın güncellenme tarihi ayrıdır; her sayfadaki tarih o sayfanın içeriğine aittir.
 
-## Yöntem
-- Kural tablosu: HP, son koşular, derece, kilo, sınıf, idman ve jokey ölçütleriyle her at puanlanır; ilk 4 ve sürpriz listesi bu tablodan çıkar.
-- Yorumcu Borsası: yorumcuların yazdığı atlar, kaç kişinin hangi sırayla yazdığı, güçlü yorumcu karnesi (geçmiş isabet) ve canlı para hareketi.
-- Geriye dönük test: kazanan ilk 4'te %60, ilk 4 + yorumcu favorisi %74 (22 gün, 354 koşu).
+## TJK Detay nedir, ne sunar?
+Yöntem: her koşudaki her at aynı kural tablosuyla puanlanır (HP, son koşular, derece, kilo, sınıf, pist/mesafe uyumu, idman, jokey); puan sırasından "ilk 4" ve "sürpriz adayları" çıkar. Yorumcu Borsası, günün yorumcularının hangi atı kaçıncı sıradan yazdığını, geçmiş isabetlerine göre "güçlü yorumcu" karnesini ve canlı muhtemel para hareketini gösterir.
 
-## Tüm sayfalar
-- Tam liste: https://tjkdetay.com/llms-full.txt
-- Site haritası: https://tjkdetay.com/sitemap.xml
+Veri kaynakları: yarış programı, sonuçlar, ödemeler, at/jokey/antrenör kayıtları ve idmanlar Türkiye Jokey Kulübü'nün (TJK) herkese açık sayfalarından alınır; muhtemel ganyan/AGF yayımlanan muhtemel tablolarından; yorumcu tahminleri herkese açık uzman/yorumcu yayınlarından derlenir. TJK Detay bağımsız bir sitedir; Türkiye Jokey Kulübü ile resmî bir bağlantısı yoktur. Resmî sonuç ve ödemeler için TJK esastır.
+
+Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bilgi amaçlıdır, bahis tavsiyesi değildir (18+). Geriye dönük testte kazanan atın ilk 4 içinde çıkma oranı yaklaşık %60, ilk 4 + yorumcu favorisi ile %74 ölçülmüştür (06–28.11.2026, 354 koşu; TJK Detay iç ölçümü). Tahminler koşudan önce SHA-256 ile mühürlenir (/tahmin-kaniti/).
+
+## Nasıl kullanılır?
+- Bugünün koşuları ve tahminler: /kosular/ ve /program/ · Sonuçlar: /sonuclar/ · Geçmiş günler: /gun/YYYY-AA-GG/ (arşiv)
+- Muhtemel ve AGF: /muhtemel-agf/ · Galop/idman: /galoplar/ · Yorumcular: /yorumcu-borsasi/, /surpriz-atlar/, /favori-atlar/
+- At, jokey, antrenör: /atlar/, /jokeyler/, /antrenorler/ · Hipodromlar: /hipodromlar/ · Terimler: /sozluk/
+
+## Önemli sayfalar
+- [Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay](https://tjkdetay.com/): Yapay zeka at yarışı tahmini: her koşu aynı kural tablosuyla puanlanır; ilk 4, sürpriz adayları, altılı ganyan kuponları ve açık karne.
+- [İzmir ve Antalya TJK yarış programı | tjkdetay](https://tjkdetay.com/program/): İzmir ve Antalya TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
+- [at yarışı tahminleri: İzmir ve Antalya | TJK Detay](https://tjkdetay.com/kosular/): İzmir ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
+- [At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi](https://tjkdetay.com/sonuclar/): İzmir ve Antalya at yarışı sonuçları: ganyan, ikili, sıralı ikili, sıralı üçlü, tabela, 6'lı, 5'li, 4'lü ve 3'lü ganyan ödemeleri.
+- [Yorumcu Borsası · TJK Detay](https://tjkdetay.com/yorumcu-borsasi/): TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
+- [Sürpriz Atlar · TJK Detay](https://tjkdetay.com/surpriz-atlar/): TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
+- [Favori Atlar · TJK Detay](https://tjkdetay.com/favori-atlar/): TJK favori atlar: her koşuda en çok yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
+- [Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay](https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/): TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
+- [Altılı ganyan tahminleri: bugünkü altılı ayakları ve kuponlar](https://tjkdetay.com/altili-ganyan-tahminleri/): altılı ganyan tahminleri: Adana 1. altılı, Adana 2. altılı, İstanbul 1. altılı, İstanbul 2. altılı.
+- [Altılı ganyan sonuçları: altılı ne verdi, kaç para verdi?](https://tjkdetay.com/altili-ganyan-sonuclari/): altılı ganyan sonuçları ve ikramiyeleri; son 30 günün bütün altılı ödemeleri ve 2026'nın en yüksek ikramiyeleri. Kaynak TJK.
+- [Muhtemel ganyan ve AGF: 28 Kasım 2026 Adana ve İstanbul](https://tjkdetay.com/muhtemel-agf/): Adana ve İstanbul at yarışları için koşu öncesi son muhtemel ganyan oranları ve AGF yüzdeleri, koşu koşu sıralı.
+- [galopları | TJK Detay](https://tjkdetay.com/galoplar/): Bugün koşacak atların son galopları: 1400, 1200, 1000, 800, 600 ve 400 metre dereceleri, pist ve tarih.
+- [Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)](https://tjkdetay.com/tahmin-kaniti/): TJK Detay ilk 4 tahminlerini koşudan önce SHA-256 ile mühürler, koşu bitince açıklar. Tahminin sonradan değiştirilmediğini kendin doğrula.
+- [Başarılı tahminler: tutan altılı kuponlarımız | TJK Detay](https://tjkdetay.com/basarili-tahminler/): Koşudan önce yayımladığımız altılı, 7'li, 5'li ve 3'lü kuponlardan tutanlar, TJK kesin ikramiyeleri ve kazanan atlarıyla tarih tarih liste.
+- [Türkiye'deki hipodromlar: pistler ve yarışlar | TJK Detay](https://tjkdetay.com/hipodromlar/): Türkiye'deki 10 hipodrom: Veliefendi, Ankara 75. Yıl, İzmir Şirinyer, Bursa, Adana, Kocaeli, Elazığ, Diyarbakır, Şanlıurfa, Antalya.
+- [Jokey istatistikleri 2026: en çok kazanan jokeyler](https://tjkdetay.com/jokey-istatistikleri/): 2026 TJK jokey istatistikleri: galibiyet, 2.-3.lük, kazanma ve ilk 3 oranları; İstanbul, Ankara, İzmir, Bursa, Adana ve diğer hipodromlarda en başarılı…
+- [Antrenör istatistikleri 2026: en çok kazanan antrenörler](https://tjkdetay.com/antrenor-istatistikleri/): 2026 TJK antrenör istatistikleri: galibiyet, ilk 3 ve kazanma oranları, şehir şehir en başarılı antrenörler. 5410 koşudan.
+- [At yarışı atları: 2026 koşu kayıtları ve dereceler | TJK Detay](https://tjkdetay.com/atlar/): At sorgulama: 2026'da TJK'da koşan 2.041 yarış atının koşu kaydı, orijini, en iyi dereceleri ve son koşusu. Ata adından ya da harf sırasından ulaş.
+- [At yarışı rehberi: altılı ganyan, AGF, idman | TJK Detay](https://tjkdetay.com/rehber/): At yarışı rehberi: altılı ganyan nasıl oynanır, AGF nasıl okunur, koşu cinsleri, handikap puanı, idman dereceleri ve pist türleri üzerine özgün yazılar.
+- [At yarışı terimleri sözlüğü: AGF, eküri, apranti | TJK Detay](https://tjkdetay.com/sozluk/): At yarışı sözlüğü: ganyan, AGF, eküri, apranti, handikap puanı ve 124 terimin kısa, anlaşılır tanımı. Örnekli ve sık sorulan sorularla.
+- [Hakkımızda: at yarışı analiz yöntemimiz | TJK Detay](https://tjkdetay.com/hakkimizda/): TJK Detay'ın koşu analiz yöntemi: kural tablosu, ilk 4, yorumcu favorisi, sürpriz listesi ve sürpriz olasılığı. Bilgi amaçlıdır, bahis tavsiyesi değildir.
+
+## Kategoriler
+- Ana sayfa (1 sayfa): Günün koşularına, kural tablosu tahminlerine ve sonuçlara giriş. Güncelleme: Her yarış günü birkaç kez (program, tahmin ve sonuç geldikçe). → https://tjkdetay.com/llms-full.txt
+- Yarış programı, muhtemel, AGF ve galoplar (35 sayfa): Günün koşu programı (at, jokey, kilo, start, son 6 koşu), hipodrom programları, muhtemel ganyan/AGF ve galop (idman) bilgileri. Güncelleme: Her yarış günü; bülten gece yayımlanır, muhtemel/AGF gün içinde yenilenir. → https://tjkdetay.com/llms-full.txt
+- Analiz ve tahminler (29 sayfa): Kural tablosuyla puanlanan ilk 4 ve sürpriz adayları, yorumcu karşılaştırması (Yorumcu Borsası, Sürpriz/Favori Atlar), altılı kuponlar, tahmin mühürleri ve karne. Güncelleme: Her yarış günü, koşudan önce; sonuçla birlikte karne güncellenir. → https://tjkdetay.com/llms-full.txt
+- Yarış sonuçları ve ikramiyeler (13 sayfa): Koşu sonuçları, ganyan ve çok ayaklı bahis ödemeleri, hipodrom bazında sonuç sayfaları. Güncelleme: Koşu bittikçe aynı gün. → https://tjkdetay.com/llms-full.txt
+- Hipodromlar ve pist (14 sayfa): Türkiye'deki hipodromlar, pist durumu, pist rekorları ve hipodrom istatistikleri. Güncelleme: Değişiklik oldukça. → https://tjkdetay.com/llms-full.txt
+- İstatistik ve araçlar (37 sayfa): Derece, kilo, kulvar, form, dinlenme süresi, kazanma farkı gibi istatistik sayfaları ve kupon/derece hesaplama araçları. Güncelleme: Veri geldikçe. → https://tjkdetay.com/llms-full.txt
+- Jokey sayfaları ve istatistikleri (230 sayfa): Jokey performansı, kazanma ve ilk 3 oranları, hipodrom bazında jokey istatistikleri. Güncelleme: Yarış günleri. → https://tjkdetay.com/llms/jokeyler.txt
+- Antrenör sayfaları ve istatistikleri (582 sayfa): Antrenör performansı ve hipodrom bazında antrenör istatistikleri. Güncelleme: Yarış günleri. → https://tjkdetay.com/llms/antrenorler.txt
+- At sayfaları (2588 sayfa): Her atın yarış geçmişi, dereceleri, jokey/antrenör bilgisi ve performans özeti. Güncelleme: At yeni koşu yaptıkça. → https://tjkdetay.com/llms/atlar.txt
+- At sahipleri (980 sayfa): Sahip bazında atlar ve sonuçlar. Güncelleme: Yarış günleri. → https://tjkdetay.com/llms/sahipler.txt
+- Rehberler (18 sayfa): At yarışı rehberleri: altılı ganyan, AGF, koşu cinsleri, handikap puanı, idman dereceleri, pist türleri. Güncelleme: Yeni yazı eklendikçe. → https://tjkdetay.com/llms-full.txt
+- Sözlük (27 sayfa): At yarışı terimlerinin tanımları (ganyan, AGF, eküri, apranti, handikap puanı...). Güncelleme: Yeni terim eklendikçe. → https://tjkdetay.com/llms-full.txt
+- Haberler (30 sayfa): At yarışı haberleri ve duyurular. Güncelleme: Haber oldukça. → https://tjkdetay.com/llms-full.txt
+- Gün arşivi (99 sayfa): Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır. Güncelleme: Arşiv; gün kapandıktan sonra değişmez. → https://tjkdetay.com/llms/arsiv.txt
+- Üyelik (2 sayfa): Premium üyelik tanıtımı (Premium içerik bu dokümantasyonda yer almaz). Güncelleme: Gerektikçe. → https://tjkdetay.com/llms-full.txt
+
+## Makine okunabilir kaynaklar
+- Tam AI dokümantasyonu: https://tjkdetay.com/llms-full.txt
+- English guide: https://tjkdetay.com/llms-en.txt
+- XML site haritası (kategori bazlı): https://tjkdetay.com/sitemap.xml
+- robots.txt: https://tjkdetay.com/robots.txt
