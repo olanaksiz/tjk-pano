@@ -346,7 +346,7 @@ Son içerik değişikliği: 2026-12-05
 ### Favori Atlar · TJK Detay
 URL: https://tjkdetay.com/favori-atlar/
 Açıklama: TJK favori atlar: her koşuda en çok yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/yorumcu-borsasi/, https://tjkdetay.com/surpriz-atlar/
 
 ### Hazır kuponlar: bugünün altılı ganyan kuponları | TJK Detay
@@ -408,7 +408,7 @@ Son içerik değişikliği: 2026-12-05
 ### Sürpriz Atlar · TJK Detay
 URL: https://tjkdetay.com/surpriz-atlar/
 Açıklama: TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/yorumcu-borsasi/
 
 ### Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)
@@ -457,7 +457,7 @@ Son içerik değişikliği: 2026-12-05
 URL: https://tjkdetay.com/yorumcu-borsasi/
 Açıklama: TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
 Bölümler: Kaydedilen şablon kuponlar · Yorumcular ve karneleri
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/surpriz-atlar/, https://tjkdetay.com/favori-atlar/
 
 ### Yorumcu ilk 4: koşu koşu yorumcu yüzdeleri | TJK Detay
@@ -775,56 +775,56 @@ Son içerik değişikliği: 2026-12-05
 URL: https://tjkdetay.com/hakkimizda/
 Açıklama: TJK Detay'ın koşu analiz yöntemi: kural tablosu, ilk 4, yorumcu favorisi, sürpriz listesi ve sürpriz olasılığı. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 Bölümler: Nasıl analiz ediyoruz · Yazar: Uzman Hesap · Terimler · Sorumluluk · İletişim
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Çerez Politikası | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/cerez-politikasi/
 Açıklama: tjkdetay.com çerez politikası: çerez ve reklam kodu kullanmayız; anonim ziyaret sayacı ve üyelik oturumu için tarayıcı deposunu sınırlı kullanırız.
 Bölümler: Çerez nedir? · Sitemiz çerez kullanıyor mu? · Anonim ziyaret sayacı · Zorunlu kayıtlar (izin gerekmez) · Üye girişi yaptığınızda · Barındırma hizmeti · Başka sitelere geçtiğinizde · İleride değişirse
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İptal ve İade Koşulları | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/iptal-ve-iade/
 Açıklama: tjkdetay.com premium üyelik iptal ve iade koşulları: aboneliğin nasıl iptal edileceği, cayma hakkı, iade süresi ve ödemenin geri alınması.
 Bölümler: Kısaca · İade edilen durumlar · Nasıl başvurulur? · İade nasıl yapılır? · Üyelik iptali
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kişisel Verileri Koruma | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/kisisel-verileri-koruma/
 Açıklama: KVKK aydınlatma metni: Elyapa E-Ticaret Hizmetleri Ltd. Şti. tarafından işlenen kişisel veriler ve haklarınız.
 Bölümler: 1. Veri sorumlusu · 2. Hangi kişisel verileri işliyoruz? · 3. Hangi amaçlarla işliyoruz? · 4. Hukuki sebep ve toplama yöntemi · 5. Kimlere aktarılır? · 6. Ne kadar saklıyoruz? · 7. Haklarınız · 8. Nasıl başvurabilirsiniz?
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kullanım Şartları | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/kullanim-sartlari/
 Açıklama: tjkdetay.com kullanım şartları: hizmetin niteliği, yaş sınırı, TJK ile ilişki, fikri mülkiyet ve sorumluluk.
 Bölümler: 1. Hizmetin niteliği · 2. Yaş sınırı ve sorumlu oyun · 3. Türkiye Jokey Kulübü ile ilişki · 4. Bilgilerin doğruluğu · 5. Fikri mülkiyet · 6. Üyelik ve ücretli hizmetler · 7. Başka sitelere bağlantılar · 8. Değişiklikler
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Mesafeli Satış Sözleşmesi | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/mesafeli-satis-sozlesmesi/
 Açıklama: tjkdetay.com premium üyelik mesafeli satış sözleşmesi: taraflar, hizmetin konusu, fiyat, ödeme, teslim, cayma hakkı ve uyuşmazlık çözümü.
 Bölümler: Madde 1 · Taraflar · Madde 2 · Konu · Madde 4 · İfa · Madde 5 · Cayma hakkı · Madde 6 · Tarafların beyanları · Madde 7 · Uyuşmazlıkların çözümü · Madde 8 · Yürürlük
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ön Bilgilendirme Formu | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/on-bilgilendirme-formu/
 Açıklama: tjkdetay.com premium üyelik ön bilgilendirme formu: satıcı bilgileri, hizmetin nitelikleri, toplam fiyat, ödeme yöntemi ve cayma hakkı.
 Bölümler: 1. Satıcı · 2. Hizmetin konusu ve temel nitelikleri · 4. İfa ve süre · 5. Cayma hakkı · 6. Şikâyet ve başvuru
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Reklam Politikası | TJK Detay
 URL: https://tjkdetay.com/hakkimizda/reklam-politikasi/
 Açıklama: TJK Detay reklam politikası: analizlerin bağımsızlığı, reklam ve sponsorlu içeriğin nasıl işaretlendiği, bahis reklamı ve yaş sınırı kuralları.
 Bölümler: Bugünkü durum · Analizlerin bağımsızlığı · İleride reklam yayımlanırsa · Reklam başvurusu ve şikâyet
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Hız figürleri: bugünkü atların 100 metre hızı ve tahmini derecesi
@@ -1311,210 +1311,210 @@ Güncelleme sıklığı: Haber oldukça.
 URL: https://tjkdetay.com/haberler/
 Açıklama: Günlük at yarışı haberleri: TJK büyük koşu sonuçları, sezon açılışları, aygır ve yetiştiricilik haberleri, kurum duyuruları; kısa, özgün ve kaynaklı.
 Bölümler: 28 Kasım 2026 · 29 Kasım 2026 · 30 Kasım 2026 · 1 Aralık 2026 · 2 Aralık 2026 · 27 Kasım 2026 · 26 Kasım 2026 · 25 Kasım 2026
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ankara sezonunun son gününde Hitit Koşusu (G2) Haroldcooper'ın
 URL: https://tjkdetay.com/haberler/2026-11-14-haroldcooper-hitit-kosusu-g2/
 Açıklama: Ankara Hipodromu'nda 14 Kasım'da 2 yaşlı İngiliz taylar için 1400 metre çim pistte koşulan G2 Hitit Koşusu'nu Haroldcooper 1.26.21 ile kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Fetih Koşusu (G3) Brando'nun: kariyerindeki üçüncü grup zaferi
 URL: https://tjkdetay.com/haberler/2026-11-15-brando-fetih-kosusu-g3/
 Açıklama: Veliefendi'de 15 Kasım'da 2400 metre ağır çim pistte koşulan G3 Fetih Koşusu'nu 3 yaşlı Brando 2.35.75 ile kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Whizbang, Atıf Esenbel Koşusu ile üst üste 6. galibiyette
 URL: https://tjkdetay.com/haberler/2026-11-15-whizbang-atif-esenbel-kosusu-g3/
 Açıklama: Veliefendi'de 15 Kasım'da 1400 metre ağır çim pistte koşulan G3 Atıf Esenbel Koşusu'nu 3 yaşlı Whizbang 1.25.73 ile kazandı; bu atın üst üste altıncı…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Şanlıurfa'da Hilvan Belediye Başkanlığı Koşusu Derbeder Ali'nin
 URL: https://tjkdetay.com/haberler/2026-11-16-derbeder-ali-hilvan-belediye-baskanligi-kosusu/
 Açıklama: Şanlıurfa Hipodromu'nda 16 Kasım'da koşulan KV-6 sınıfındaki Hilvan Belediye Başkanlığı Koşusu'nu Derbeder Ali, 2000 metre kum pistte 2.37.82 ile kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Adana ve Antalya'da sonbahar–kış yarış sezonu başladı
 URL: https://tjkdetay.com/haberler/2026-11-17-adana-antalya-sonbahar-kis-sezonu/
 Açıklama: Türkiye Jokey Kulübü'nün kış takviminde Adana Yeşiloba ve Antalya hipodromlarında sonbahar–kış yarış sezonu 17 Kasım Salı günü açıldı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Antalya'da Jandarma Koşusu'nu Cihana Bedel kazandı | TJK Detay
 URL: https://tjkdetay.com/haberler/2026-11-17-cihana-bedel-jandarma-kosusu/
 Açıklama: Antalya Hipodromu'nda 17 Kasım'da koşulan KV-6 sınıfındaki Jandarma Koşusu'nu Cihana Bedel, 2200 metre kum pistte 2.39.42'lik dereceyle kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ömer Caf Koşusu'nda kazanan Orçuntay | TJK Detay
 URL: https://tjkdetay.com/haberler/2026-11-17-orcuntay-omer-caf-kosusu/
 Açıklama: Adana Yeşiloba Hipodromu'nda 17 Kasım'da 4 ve yukarı yaşlı Arap atları için koşulan KV-6 sınıfındaki Ömer Caf Koşusu'nu Orçuntay, 1900 metre kum pistte…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK
 URL: https://tjkdetay.com/haberler/2026-11-18-cualificar-turkiyeye-geliyor/
 Açıklama: Türkiye Jokey Kulübü, Godolphin ekürisinden satın aldığı 2022 doğumlu Cualificar'ı (Lope De Vega – Qualify) Türkiye'ye getiriyor; at 2027'de aygırlık…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK 13. Resim Yarışması sergisi Elazığ'da ziyarete açıldı
 URL: https://tjkdetay.com/haberler/2026-11-18-tjk-resim-yarismasi-sergisi-elazig/
 Açıklama: Gazi Koşusu'nun 100. yılı için 'At, At Sevgisi ve At Yarışı' temasıyla düzenlenen TJK 13. Resim Yarışması'nın seçilmiş 39 eseri 18 Kasım'da Elazığ'da…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir'de kış sezonu açıldı: ilk koşu Lady Ecrin'in
 URL: https://tjkdetay.com/haberler/2026-11-19-izmir-sonbahar-kis-sezonu-basladi/
 Açıklama: İzmir Şirinyer Hipodromu'nda sonbahar–kış yarış sezonu 19 Kasım Perşembe günü 7 koşulu programla başladı; sezonun ilk koşusunu Lady Ecrin kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Şanlıurfa Hipodromu
 URL: https://tjkdetay.com/haberler/2026-11-21-sanliurfa-hipodromu-cocuk-haklari-gunu/
 Açıklama: Şanlıurfa Hipodrom Müdürlüğü, 20 Kasım Dünya Çocuk Hakları Günü kapsamında Şanlıurfa Büyükşehir Belediyesi ile birlikte çocukların atlarla tanıştığı ve…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Adana'da Karataş Belediyesi Koşusu Periwinkle'ın | TJK Detay
 URL: https://tjkdetay.com/haberler/2026-11-22-periwinkle-karatas-belediyesi-kosusu/
 Açıklama: Adana Yeşiloba Hipodromu'nda 22 Kasım'da koşulan KV-6 sınıfındaki Karataş Belediyesi Koşusu'nu Periwinkle, 1400 metre kum pistte 1.30.80'lik dereceyle…
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Korkmaz Kardeşler, İsmail Çizik Koşusu'nda 5 boy farkla 1.
 URL: https://tjkdetay.com/haberler/2026-11-23-korkmaz-kardesler-ismail-cizik-kosusu/
 Açıklama: Şanlıurfa'da 23 Kasım'da 1700 metre kumda koşulan KV-6 İsmail Çizik Koşusu'nu 3 yaşlı Korkmaz Kardeşler 1.57.48 ile 5 boy farkla kazandı.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Apranti Eğitim Merkezi'nde Öğretmenler Günü kutlaması
 URL: https://tjkdetay.com/haberler/2026-11-24-apranti-egitim-merkezi-ogretmenler-gunu/
 Açıklama: Veliefendi'deki Ekrem Kurt Apranti Eğitim Merkezi'nde 24 Kasım'da Öğretmenler Günü, kursiyerlerin şiirleri ve pasta kesimiyle kutlandı.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK 2027 yarış programı ve genel hükümler taslağını açıkladı
 URL: https://tjkdetay.com/haberler/2026-11-25-2027-yaris-programi-taslagi/
 Açıklama: Türkiye Jokey Kulübü, 2027 yılının yarış programı ile genel hükümler taslağını yayımladı; öneriler kulübün yıllık program e-posta adresine iletilebiliyor.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kazablanka'daki TJK Koşusu'nda zafer Shawan Atlas'ın
 URL: https://tjkdetay.com/haberler/2026-11-25-fas-tjk-kosusu-shawan-atlas/
 Açıklama: Fas'ın Casa Anfa Hipodromu'nda 22 Kasım'da Arap atlarıyla 1900 metrede koşulan Türkiye Jokey Kulübü Koşusu'nu Shawan Atlas kazandı.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir 7. koşuda attan düşen apranti hastaneye sevk edildi
 URL: https://tjkdetay.com/haberler/2026-11-26-izmir-7-kosu-apranti-dusme/
 Açıklama: 26 Kasım İzmir Şirinyer'deki 7. koşuda İzmir Güneşi'nden düşen apranti jokey, TJK'nın açıklamasına göre kontrol amacıyla hastaneye götürüldü.
 Bölümler: Ayrıntılar · İlgili sayfalar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK 2027 bütçe genel kurulu 12 Aralık'ta Veliefendi'de
 URL: https://tjkdetay.com/haberler/2026-11-26-tjk-2027-butce-genel-kurulu/
 Açıklama: Türkiye Jokey Kulübü'nün 2027 bütçelerini oylayacağı olağan genel kurul 12 Aralık Cumartesi 10.30'da toplanacak; çoğunluk olmazsa 20 Aralık'ta.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Arap taylarının 3 yaş muayenesi 4 Ocak–7 Şubat arasında
 URL: https://tjkdetay.com/haberler/2026-11-27-arap-taylari-3-yas-muayenesi/
 Açıklama: 2024 doğumlu özel yetiştirme ve ithal Arap tayları DNA, eşkal ve ırk muayenesinden geçecek; takvim 4 Ocak'ta Şanlıurfa ve Adana'da başlıyor.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Tulga Yüzatlı Koşusu (KV-9) Touch Of Thunder'ın
 URL: https://tjkdetay.com/haberler/2026-11-28-touch-of-thunder-tulga-yuzatli-kosusu/
 Açıklama: Veliefendi'de sentetik 1400 metrede koşulan KV-9'u Ali Yıldız'ın bindiği Touch Of Thunder 1.23.03 ile kazandı; 14 startta 6. galibiyet.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Adana'da Çukurova Üniversitesi Rektörlüğü Koşusu 4 boy farkla Mercier'in
 URL: https://tjkdetay.com/haberler/2026-11-29-mercier-cukurova-universitesi-kosusu/
 Açıklama: Yeşiloba'da 1300 metre kumdaki Handikap 21'i 3 yaşlı Mercier, Erhan Aktuğ ile 1.21.29'da 4 boy farkla kazandı.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir Vali Koşusu (G3) burun farkla Varlık Efesi'nin
 URL: https://tjkdetay.com/haberler/2026-11-29-varlik-efesi-izmir-vali-kosusu-g3/
 Açıklama: Şirinyer'de 1600 metre kumda koşulan G3'ü Gökhan Gökçe'nin bindiği Varlık Efesi, Beyazışık'ı burun farkla geçerek kazandı.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK 2027 aşım sezonu aygır ücretlerini açıkladı
 URL: https://tjkdetay.com/haberler/2026-11-30-2027-asim-sezonu-tjk-aygirlari/
 Açıklama: Hara ve aşım istasyonlarındaki aygırların üniteleri, KDV dahil aşım ücretleri ve kısrak kontenjanları belirlendi; günübirlik aşıma %10 indirim var.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### 46. Japan Cup'ı Ombudsman kazandı
 URL: https://tjkdetay.com/haberler/2026-11-30-japan-cup-ombudsman/
 Açıklama: Tokyo'da 2400 metre çimde koşulan G1 Japan Cup'ı Godolphin'in Ombudsman'ı William Buick ile kazandı; geçen yılın galibi Calandagan ikinci.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Deep Impact oğlu Satono Diamond 2027'de Türkiye'de aşıma başlıyor
 URL: https://tjkdetay.com/haberler/2026-11-30-satono-diamond-turkiyeye-geliyor/
 Açıklama: TJK'nın satın aldığı Kikuka Sho ve Arima Kinen galibi Satono Diamond, ithalat işlemleri tamamlanınca 2027 aşım sezonunda hizmet verecek.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK aygırı Time Test'in oğlu Path to Power, G1 Hollywood Derby'de ikinci
 URL: https://tjkdetay.com/haberler/2026-11-30-time-test-path-to-power-hollywood-derby/
 Açıklama: Del Mar'da 1800 metre çimdeki G1 Hollywood Derby'yi Proletariat kazandı; Time Test yavrusu Path to Power ikinci oldu.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK 13. Resim Yarışması sergisi Adana'da: 7 Aralık'a kadar ücretsiz
 URL: https://tjkdetay.com/haberler/2026-12-01-tjk-resim-yarismasi-sergisi-adana/
 Açıklama: "Gazi Koşusu'nun 100. Yılı, At ve At Yarışı" temalı eserler Seyhan Belediyesi Çırçır Sanat Merkezi'nde 09.00–17.00 arası gezilebilecek.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Murat Yazıcı Koşusu (KV-8) Konaklı'nın: favori Gökmete'yi 2 boy geçti
 URL: https://tjkdetay.com/haberler/2026-12-02-konakli-murat-yazici-kosusu/
 Açıklama: Veliefendi'de 1400 metre sentetikteki KV-8'i Adem Aslan'ın bindiği Konaklı 1.32.18 ile kazandı; ganyan 7,70.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Veliefendi'de kum koşuları sentetik piste alındı
 URL: https://tjkdetay.com/haberler/2026-12-02-veliefendi-kum-kosulari-sentetige-alindi/
 Açıklama: 2 Aralık'ta kum pistte su birikintileri ve göllenme nedeniyle Komiserler Kurulu, günün kum koşularını sentetiğe aldı.
 Bölümler: Ayrıntılar · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-04
+Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ## Gün arşivi (100 sayfa)
