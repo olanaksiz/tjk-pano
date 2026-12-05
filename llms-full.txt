@@ -1342,7 +1342,7 @@ Bölümler: 2026'da kırılan pist rekorları · Adana pist rekorları · Ankara
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-## İstatistik ve araçlar (36 sayfa)
+## İstatistik ve araçlar (37 sayfa)
 Ne işe yarar: Derece, kilo, kulvar, form, dinlenme süresi, kazanma farkı gibi istatistik sayfaları ve kupon/derece hesaplama araçları.
 Güncelleme sıklığı: Veri geldikçe.
 
@@ -1434,6 +1434,12 @@ URL: https://tjkdetay.com/gec-cikis-istatistikleri/
 Açıklama: At yarışında geç çıkış: startta geç kalan atların kazanma ve ilk 3 oranı, geç çıkış boyuna göre sonuçlar, en sık geç çıkan atlar ve jokeyler (TJK 2026).
 Bölümler: Geç çıkış ve normal çıkış karşılaştırması · Geç çıkış boyuna göre sonuç · En sık geç çıkan atlar · Atı en az geç çıkan jokeyler (en az 150 biniş) · Veri ve yöntem · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
+
+### Gizlilik politikası | TJK Detay
+URL: https://tjkdetay.com/gizlilik-politikasi/
+Açıklama: TJK Detay web sitesi ve Android uygulaması gizlilik politikası: hangi verileri işliyoruz, neden, kimlerle paylaşıyoruz, verilerini nasıl sildirebilirsin.
+Bölümler: Kapsam · Hangi verileri işliyoruz? · Verileri ne için kullanıyoruz? · Paylaşım ve aktarım · Saklama ve silme · Haklarınız (KVKK) · Yaş sınırı ve içerik · Sık sorulan sorular
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Hakkımızda: at yarışı analiz yöntemimiz | TJK Detay
