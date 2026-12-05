@@ -269,7 +269,7 @@ Bölümler: Bugün Şanlıurfa'da yarış var mı? · Son yarış günü: 9 Kas�
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-## Analiz ve tahminler (29 sayfa)
+## Analiz ve tahminler (31 sayfa)
 Ne işe yarar: Kural tablosuyla puanlanan ilk 4 ve sürpriz adayları, yorumcu karşılaştırması (Yorumcu Borsası, Sürpriz/Favori Atlar), altılı kuponlar, tahmin mühürleri ve karne.
 Güncelleme sıklığı: Her yarış günü, koşudan önce; sonuçla birlikte karne güncellenir.
 
@@ -298,6 +298,20 @@ Son içerik değişikliği: 2026-12-05
 URL: https://tjkdetay.com/antalya-at-yarisi-tahminleri/
 Açıklama: Antalya at yarışı tahminleri ve sonuçları: yarış günlerinde koşu koşu ilk 4 analizi; son yarış günü kazananları ve altılı ödemesi.
 Bölümler: Son Antalya yarış günü · Antalya koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
+Son içerik değişikliği: 2026-12-05
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
+
+### At yarışı tahmin programı ve tahmin makinesi | TJK Detay
+URL: https://tjkdetay.com/at-yarisi-tahmin-programi/
+Açıklama: At yarışı tahmin programı, tahmin makinesi ve tutturma programı nasıl çalışır? Yapay zekâ analiz programımızın kuralları, açık isabet karnesi ve gerçekçi beklentiler.
+Bölümler: Tahmin programı ne yapar? · Tahmin makinesi ne kadar tutuyor? (açık karne) · "Tutturma programı" diyenlere dikkat · Programı nasıl kullanırsın? · Sık sorulan sorular
+Son içerik değişikliği: 2026-12-05
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
+
+### At yarışı tahmin ve analiz siteleri: nasıl seçilir? | TJK Detay
+URL: https://tjkdetay.com/at-yarisi-tahmin-siteleri/
+Açıklama: En iyi at yarışı tahmin ve analiz siteleri nasıl seçilir? 5 site türünün karşılaştırması, 6 soruluk puan kartı, uyarı işaretleri ve TJK Detay'ın açık isabet karnesi.
+Bölümler: Altı ölçüt · At yarışı tahmin sitesi türleri: karşılaştırma · Kendi puan kartın: bir siteyi 6 soruda değerlendir · Uzak durman gereken işaretler · TJK Detay bu ölçütlerde nerede? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -670,7 +684,7 @@ Bölümler: 2026'da kırılan pist rekorları · Adana pist rekorları · Ankara
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-## İstatistik ve araçlar (38 sayfa)
+## İstatistik ve araçlar (36 sayfa)
 Ne işe yarar: Derece, kilo, kulvar, form, dinlenme süresi, kazanma farkı gibi istatistik sayfaları ve kupon/derece hesaplama araçları.
 Güncelleme sıklığı: Veri geldikçe.
 
@@ -698,19 +712,6 @@ Son içerik değişikliği: 2026-12-05
 ### Altılım ne verir? AGF ile altılı ganyan ödeme tahmini
 URL: https://tjkdetay.com/altilim-ne-verir/
 Açıklama: Altılı kuponunu işaretle: kombinasyon, kupon bedeli, ayak ayak durum ve AGF'ye göre tahmini ödeme.
-Son içerik değişikliği: 2026-12-05
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
-
-### At yarışı tahmin programı ve tahmin makinesi | TJK Detay
-URL: https://tjkdetay.com/at-yarisi-tahmin-programi/
-Açıklama: At yarışı tahmin programı, tahmin makinesi ve tutturma programı nasıl çalışır? Yapay zekâ analiz programımızın kuralları, açık isabet karnesi ve gerçekçi beklentiler.
-Bölümler: Tahmin programı ne yapar? · Tahmin makinesi ne kadar tutuyor? (açık karne) · "Tutturma programı" diyenlere dikkat · Programı nasıl kullanırsın? · Sık sorulan sorular
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
-
-### At yarışı tahmin ve analiz siteleri: nasıl seçilir? | TJK Detay
-URL: https://tjkdetay.com/at-yarisi-tahmin-siteleri/
-Açıklama: En iyi at yarışı tahmin ve analiz siteleri nasıl seçilir? 5 site türünün karşılaştırması, 6 soruluk puan kartı, uyarı işaretleri ve TJK Detay'ın açık isabet karnesi.
-Bölümler: Altı ölçüt · At yarışı tahmin sitesi türleri: karşılaştırma · Kendi puan kartın: bir siteyi 6 soruda değerlendir · Uzak durman gereken işaretler · TJK Detay bu ölçütlerde nerede? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
