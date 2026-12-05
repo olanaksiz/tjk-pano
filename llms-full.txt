@@ -1645,7 +1645,7 @@ Tüm sayfa listesi: https://tjkdetay.com/llms/sahipler.txt
 - [A. Ferhat küçüker at sahibi istatistikleri 2026: 2 galibiyet](https://tjkdetay.com/sahipler/a-ferhat-kucuker/): A. Ferhat küçüker (at sahibi), 2026'da 25 koşuda 2 galibiyet aldı (%8,0). En çok İzmir'de koştu. En çok kazandıran atı Emperor. Pist kırılımı ve son yarışlar.
 - [A. Firuzhan kanatlı at sahibi istatistikleri 2026: 2 galibiyet](https://tjkdetay.com/sahipler/a-firuzhan-kanatli/): A. Firuzhan kanatlı (at sahibi), 2026'da 26 koşuda 2 galibiyet aldı (%7,7). En çok Adana'da koştu. En çok kazandıran atı Dodokan.
 
-## Rehberler (21 sayfa)
+## Rehberler (22 sayfa)
 Ne işe yarar: At yarışı rehberleri: altılı ganyan, AGF, koşu cinsleri, handikap puanı, idman dereceleri, pist türleri.
 Güncelleme sıklığı: Yeni yazı eklendikçe.
 
@@ -1703,6 +1703,12 @@ URL: https://tjkdetay.com/rehber/devirli-altili-ve-tevzi/
 Açıklama: Devreden altılı ganyan nedir, devirli altılı ne zaman olur, bugün devir var mı nasıl anlaşılır? Tevzi miktarı ve en yüksek altılı ikramiyeleri.
 Bölümler: Devirli altılı nedir? · Tevzi miktarı nedir? · En yüksek altılı ikramiyeleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
+
+### Eküri ne demek? At yarışında eküri kuralı ve bahse etkisi
+URL: https://tjkdetay.com/rehber/ekuri-ne-demek/
+Açıklama: Eküri ne demek, eküri at kazanırsa ötekine oynayan da kazanır mı? Hangi bahislerde geçerli, eküri at koşmazsa ne olur; yönetmelik ve 98 koşuluk veriyle anlattık.
+Bölümler: Eküri ne demek? Kısa cevap · Eküri bahse nasıl etki eder? · Eküri at koşmazsa ne olur? · Verilerle eküri: eküri atlar ne sıklıkla kazanıyor? · Kupon kurarken eküri nasıl kullanılır? · Sık sorulan sorular
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ganyan, Plase, İkili Farkı: Temel Bahis Türleri | TJK Detay

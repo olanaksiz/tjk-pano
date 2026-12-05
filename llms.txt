@@ -50,7 +50,7 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 - Antrenör sayfaları ve istatistikleri (582 sayfa): Antrenör performansı ve hipodrom bazında antrenör istatistikleri. Güncelleme: Yarış günleri. → https://tjkdetay.com/llms/antrenorler.txt
 - At sayfaları (2588 sayfa): Her atın yarış geçmişi, dereceleri, jokey/antrenör bilgisi ve performans özeti. Güncelleme: At yeni koşu yaptıkça. → https://tjkdetay.com/llms/atlar.txt
 - At sahipleri (980 sayfa): Sahip bazında atlar ve sonuçlar. Güncelleme: Yarış günleri. → https://tjkdetay.com/llms/sahipler.txt
-- Rehberler (21 sayfa): At yarışı rehberleri: altılı ganyan, AGF, koşu cinsleri, handikap puanı, idman dereceleri, pist türleri. Güncelleme: Yeni yazı eklendikçe. → https://tjkdetay.com/llms-full.txt
+- Rehberler (22 sayfa): At yarışı rehberleri: altılı ganyan, AGF, koşu cinsleri, handikap puanı, idman dereceleri, pist türleri. Güncelleme: Yeni yazı eklendikçe. → https://tjkdetay.com/llms-full.txt
 - Sözlük (27 sayfa): At yarışı terimlerinin tanımları (ganyan, AGF, eküri, apranti, handikap puanı...). Güncelleme: Yeni terim eklendikçe. → https://tjkdetay.com/llms-full.txt
 - Haberler (30 sayfa): At yarışı haberleri ve duyurular. Güncelleme: Haber oldukça. → https://tjkdetay.com/llms-full.txt
 - Gün arşivi (100 sayfa): Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır. Güncelleme: Arşiv; gün kapandıktan sonra değişmez. → https://tjkdetay.com/llms/arsiv.txt
