@@ -269,7 +269,7 @@ Bölümler: Bugün Şanlıurfa'da yarış var mı? · Son yarış günü: 9 Kas�
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-## Analiz ve tahminler (100 sayfa)
+## Analiz ve tahminler (101 sayfa)
 Ne işe yarar: Kural tablosuyla puanlanan ilk 4 ve sürpriz adayları, yorumcu karşılaştırması (Yorumcu Borsası, Sürpriz/Favori Atlar), altılı kuponlar, tahmin mühürleri ve karne.
 Güncelleme sıklığı: Her yarış günü, koşudan önce; sonuçla birlikte karne güncellenir.
 
@@ -365,8 +365,8 @@ Son içerik değişikliği: 2026-12-05
 
 ### Gazete ve site at yarışı tahminleri, bankolar: hepsi tek sayfada | TJK Detay
 URL: https://tjkdetay.com/gazete-at-yarisi-tahminleri/
-Açıklama: Gazete ve site at yarışı tahminleri: Fanatik, Fotomaç, Kırbaç gazeteleri; Hipodrom, Nesine, Misli, Bitalih uzman yorumları ve YouTube yorumcularının seçimleri, bankolar ve isabet karnesi.
-Bölümler: Tüm gazete tahminleri nerede? · Site uzman yorumları: Hipodrom, Nesine, Misli, Bitalih · Gazete bankoları: hangi at "banko"? · Hangi yorumcu daha çok tutturuyor? · Sık sorulan sorular
+Açıklama: Gazete ve site at yarışı tahminleri: Fanatik, Fotomaç, Kırbaç gazeteleri; Hipodrom, Nesine, Misli, Bitalih, LiderForm uzman yorumları; Bariyer Dibi, Horse Turk gibi YouTube yorumcularının seçimleri, bankolar ve isabet karnesi.
+Bölümler: Tüm gazete tahminleri nerede? · Site uzman yorumları: Hipodrom, Nesine, Misli, Bitalih, LiderForm · Gazete bankoları: hangi at "banko"? · Hangi yorumcu daha çok tutturuyor? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -444,6 +444,12 @@ URL: https://tjkdetay.com/tek-altili/
 Açıklama: TJK tek altılı kolonları: her ayağın AGF 1.'si (1,25 TL), AGF ilk 2 ve ilk 3 kuponları ve 2026 arşivinde ne kazandırdıkları.
 Bölümler: Bugünkü tek altılı kolonları · Arşiv karnesi: AGF kuponları ne kazandırdı? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-05
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
+
+### Yabancı at yarışı tahminleri: yurt dışı koşular rehberi | TJK Detay
+URL: https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
+Açıklama: Yabancı at yarışı tahminleri için rehber: ABD, Fransa, İngiltere ve Güney Afrika koşularında sabit oran, AGF ve para akışı nasıl okunur, hangi bahis daha istikrarlı?
+Bölümler: Yabancı koşular nedir? · Yabancı at yarışı tahmini yaparken nelere bakılır? · Yabancı koşularda hangi bahis daha mantıklı? · Yabancı koşu programı ve sonuçları · Sık sorulan sorular
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Yapay zekâ altılı ganyan tahminleri ve hazır kuponlar
@@ -1178,7 +1184,7 @@ Bölümler: Bugünün AGF birincileri · AGF 1. at ne kadar tutuyor? · Gün gü
 Son içerik değişikliği: 2026-12-05
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### AGF tablosu ve otomatik AGF kuponu | TJK Detay
+### AGF tablosu, at yarışı tahminleri ve AGF kuponu | TJK Detay
 URL: https://tjkdetay.com/agf-tablosu/
 Açıklama: Adana ve İstanbul altılı ganyan AGF tablosu: her ayakta atların AGF yüzdesi, eşik seçerek otomatik AGF kuponu, kombinasyon ve tutar hesabı.
 Bölümler: Sık sorulan sorular
