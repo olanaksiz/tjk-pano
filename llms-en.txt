@@ -20,7 +20,7 @@ Race cards, results, payouts, horse/jockey/trainer records and workouts are take
 - https://tjkdetay.com/favori-atlar/ — Favori Atlar · TJK Detay
 - https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/ — Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay
 - https://tjkdetay.com/altili-ganyan-tahminleri/ — Altılı ganyan tahminleri (6 Aralık): bugünkü altılı ayakları | TJK Detay
-- https://tjkdetay.com/altili-ganyan-sonuclari/ — Altılı ganyan sonuçları: altılı ne verdi? (5 Aralık) | TJK Detay
+- https://tjkdetay.com/altili-ganyan-sonuclari/ — Altılı ganyan sonuçları: altılı ne verdi? (6 Aralık) | TJK Detay
 - https://tjkdetay.com/muhtemel-agf/ — Muhtemel ganyan ve AGF (6 Aralık): İzmir ve Adana | TJK Detay
 - https://tjkdetay.com/galoplar/ — At yarışı galopları (5 Aralık): bugün koşacak atların idmanları | TJK Detay
 - https://tjkdetay.com/tahmin-kaniti/ — Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)
