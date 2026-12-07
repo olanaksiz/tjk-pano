@@ -2,7 +2,7 @@
 
 > Türkiye at yarışları için bağımsız, Türkçe analiz sitesi: günlük yarış programı, kural tablosuyla yapay zekâ destekli tahminler (ilk 4 + sürpriz adayları), yorumcu karşılaştırması, muhtemel/AGF, galop, sonuçlar ve ikramiyeler; at, jokey, antrenör ve hipodrom istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-Bu dosyanın üretim tarihi: 07.12.2026. Yarış tarihi ile sayfanın güncellenme tarihi ayrıdır; her sayfadaki tarih o sayfanın içeriğine aittir.
+Bu dosyanın üretim tarihi: 08.12.2026. Yarış tarihi ile sayfanın güncellenme tarihi ayrıdır; her sayfadaki tarih o sayfanın içeriğine aittir.
 
 ## TJK Detay nedir, ne sunar?
 Yöntem: her koşudaki her at aynı kural tablosuyla puanlanır (HP, son koşular, derece, kilo, sınıf, pist/mesafe uyumu, idman, jokey); puan sırasından "ilk 4" ve "sürpriz adayları" çıkar. Yorumcu Borsası, günün yorumcularının hangi atı kaçıncı sıradan yazdığını, geçmiş isabetlerine göre "güçlü yorumcu" karnesini ve canlı muhtemel para hareketini gösterir.
@@ -18,16 +18,16 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 
 ## Önemli sayfalar
 - [Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay](https://tjkdetay.com/): Yapay zeka at yarışı tahmini: her koşu aynı kural tablosuyla puanlanır; ilk 4, sürpriz adayları, altılı ganyan kuponları ve açık karne.
-- [Bursa ve Şanlıurfa TJK yarış programı | tjkdetay](https://tjkdetay.com/program/): Bursa ve Şanlıurfa TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
-- [at yarışı tahminleri: Bursa ve Şanlıurfa | TJK Detay](https://tjkdetay.com/kosular/): Bursa ve Şanlıurfa at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
+- [Adana ve Antalya TJK yarış programı | tjkdetay](https://tjkdetay.com/program/): Adana ve Antalya TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
+- [at yarışı tahminleri: Adana ve Antalya | TJK Detay](https://tjkdetay.com/kosular/): Adana ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
 - [At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi](https://tjkdetay.com/sonuclar/): At yarışı sonuçları bugün: ganyan, plase, ikili, sıralı ikili, tabela, altılı, beşli, dörtlü, üçlü ganyan ve yedili plase ne kadar verdi; TJK ikramiyeleri ve dünkü sonuçlar.
 - [Yorumcu Borsası · TJK Detay](https://tjkdetay.com/yorumcu-borsasi/): TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
 - [Sürpriz Atlar · TJK Detay](https://tjkdetay.com/surpriz-atlar/): TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
 - [Favori Atlar · TJK Detay](https://tjkdetay.com/favori-atlar/): TJK favori atlar: her koşuda en çok yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
 - [Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay](https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/): TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
-- [Altılı ganyan tahminleri (7 Aralık): bugünkü altılı ayakları | TJK Detay](https://tjkdetay.com/altili-ganyan-tahminleri/): Pazartesi altılı ganyan tahminleri: 4 altılı, ayak ayak koşu bilgisi, at sayısı ve sürpriz riski. Bursa 1. altılı (1.–6. koşular, ilk ayak 13:30); Bursa 2. altılı (3.–8. koşular, ilk ayak
+- [Altılı ganyan tahminleri (8 Aralık): bugünkü altılı ayakları | TJK Detay](https://tjkdetay.com/altili-ganyan-tahminleri/): Salı altılı ganyan tahminleri: 4 altılı, ayak ayak koşu bilgisi, at sayısı ve sürpriz riski. Adana 1. altılı (1.–6. koşular, ilk ayak 14:00); Adana 2. altılı (4.–9. koşular, ilk ayak
 - [Altılı ganyan sonuçları: altılı ne verdi? (6 Aralık) | TJK Detay](https://tjkdetay.com/altili-ganyan-sonuclari/): altılı ganyan sonuçları ve ikramiyeleri: Adana 1. altılı 1.170.769,62 TL; Adana 2. altılı 401.908,87 TL; İzmir 1. altılı 35.591,06 TL; İzmir 2. altılı . Son 30 günün bütün altılı ödemeleri.
-- [Muhtemel ganyan ve AGF (7 Aralık): Bursa ve Şanlıurfa | TJK Detay](https://tjkdetay.com/muhtemel-agf/): Pazartesi TJK muhtemel ganyan ve AGF tablosu: Bursa ve Şanlıurfa koşularında atların AGF yüzdesi ve muhtemel ganyanı.
+- [Muhtemel ganyan ve AGF (8 Aralık): Adana ve Antalya | TJK Detay](https://tjkdetay.com/muhtemel-agf/): Salı TJK muhtemel ganyan ve AGF tablosu: Adana ve Antalya koşularında atların AGF yüzdesi ve muhtemel ganyanı.
 - [At yarışı galopları (5 Aralık): bugün koşacak atların idmanları | TJK Detay](https://tjkdetay.com/galoplar/): Cumartesi galopları: bugün koşacak 138 atın son 15 gündeki en yeni idmanı, 1000-800-600-400 m dereceleri ve koşudaki en hızlı işler.
 - [Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)](https://tjkdetay.com/tahmin-kaniti/): TJK Detay ilk 4 tahminlerini koşudan önce SHA-256 ile mühürler, koşu bitince açıklar. Tahminin sonradan değiştirilmediğini kendin doğrula.
 - [Başarılı tahminler: tutan altılı kuponlarımız | TJK Detay](https://tjkdetay.com/basarili-tahminler/): Koşudan önce yayımladığımız altılı, 7'li, 5'li ve 3'lü kuponlardan tutanlar, TJK kesin ikramiyeleri ve kazanan atlarıyla tarih tarih liste.
@@ -42,7 +42,7 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 ## Kategoriler
 - Ana sayfa (1 sayfa): Günün koşularına, kural tablosu tahminlerine ve sonuçlara giriş. Güncelleme: Her yarış günü birkaç kez (program, tahmin ve sonuç geldikçe). → https://tjkdetay.com/llms-full.txt
 - Yarış programı, muhtemel, AGF ve galoplar (35 sayfa): Günün koşu programı (at, jokey, kilo, start, son 6 koşu), hipodrom programları, muhtemel ganyan/AGF ve galop (idman) bilgileri. Güncelleme: Her yarış günü; bülten gece yayımlanır, muhtemel/AGF gün içinde yenilenir. → https://tjkdetay.com/llms-full.txt
-- Analiz ve tahminler (155 sayfa): Kural tablosuyla puanlanan ilk 4 ve sürpriz adayları, yorumcu karşılaştırması (Yorumcu Borsası, Sürpriz/Favori Atlar), altılı kuponlar, tahmin mühürleri ve karne. Güncelleme: Her yarış günü, koşudan önce; sonuçla birlikte karne güncellenir. → https://tjkdetay.com/llms-full.txt
+- Analiz ve tahminler (159 sayfa): Kural tablosuyla puanlanan ilk 4 ve sürpriz adayları, yorumcu karşılaştırması (Yorumcu Borsası, Sürpriz/Favori Atlar), altılı kuponlar, tahmin mühürleri ve karne. Güncelleme: Her yarış günü, koşudan önce; sonuçla birlikte karne güncellenir. → https://tjkdetay.com/llms-full.txt
 - Yarış sonuçları ve ikramiyeler (13 sayfa): Koşu sonuçları, ganyan ve çok ayaklı bahis ödemeleri, hipodrom bazında sonuç sayfaları. Güncelleme: Koşu bittikçe aynı gün. → https://tjkdetay.com/llms-full.txt
 - Hipodromlar ve pist (14 sayfa): Türkiye'deki hipodromlar, pist durumu, pist rekorları ve hipodrom istatistikleri. Güncelleme: Değişiklik oldukça. → https://tjkdetay.com/llms-full.txt
 - İstatistik ve araçlar (37 sayfa): Derece, kilo, kulvar, form, dinlenme süresi, kazanma farkı gibi istatistik sayfaları ve kupon/derece hesaplama araçları. Güncelleme: Veri geldikçe. → https://tjkdetay.com/llms-full.txt
@@ -53,7 +53,7 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 - Rehberler (22 sayfa): At yarışı rehberleri: altılı ganyan, AGF, koşu cinsleri, handikap puanı, idman dereceleri, pist türleri. Güncelleme: Yeni yazı eklendikçe. → https://tjkdetay.com/llms-full.txt
 - Sözlük (27 sayfa): At yarışı terimlerinin tanımları (ganyan, AGF, eküri, apranti, handikap puanı...). Güncelleme: Yeni terim eklendikçe. → https://tjkdetay.com/llms-full.txt
 - Haberler (30 sayfa): At yarışı haberleri ve duyurular. Güncelleme: Haber oldukça. → https://tjkdetay.com/llms-full.txt
-- Gün arşivi (102 sayfa): Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır. Güncelleme: Arşiv; gün kapandıktan sonra değişmez. → https://tjkdetay.com/llms/arsiv.txt
+- Gün arşivi (103 sayfa): Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır. Güncelleme: Arşiv; gün kapandıktan sonra değişmez. → https://tjkdetay.com/llms/arsiv.txt
 - Üyelik (2 sayfa): Premium üyelik tanıtımı (Premium içerik bu dokümantasyonda yer almaz). Güncelleme: Gerektikçe. → https://tjkdetay.com/llms-full.txt
 
 ## Makine okunabilir kaynaklar

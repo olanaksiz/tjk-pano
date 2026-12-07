@@ -1,4 +1,4 @@
-# TJK Detay — Gün arşivi (102 sayfa)
+# TJK Detay — Gün arşivi (103 sayfa)
 
 Geçmiş yarış günleri: o günün program, tahmin (ilk 4, sürpriz) ve sonuç sayfaları; değiştirilmeden saklanır. Güncelleme: Arşiv; gün kapandıktan sonra değişmez.
 
@@ -106,3 +106,4 @@ Veri kaynakları: yarış programı, sonuçlar, ödemeler, at/jokey/antrenör ka
 - [5 Aralık 2026 at yarışı tahminleri: İstanbul ve Adana | TJK Detay](https://tjkdetay.com/gun/2026-12-05/kosular/): 5 Aralık 2026 İstanbul ve Adana at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar. (son değişiklik 2026-12-06)
 - [6 Aralık 2026 at yarışı tahminleri: İzmir ve Adana | TJK Detay](https://tjkdetay.com/gun/2026-12-06/kosular/): 6 Aralık 2026 İzmir ve Adana at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar. (son değişiklik 2026-12-06)
 - [7 Aralık 2026 at yarışı tahminleri: Bursa ve Şanlıurfa | TJK Detay](https://tjkdetay.com/gun/2026-12-07/kosular/): 7 Aralık 2026 Bursa ve Şanlıurfa at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar. (son değişiklik 2026-12-07)
+- [8 Aralık 2026 at yarışı tahminleri: Adana ve Antalya | TJK Detay](https://tjkdetay.com/gun/2026-12-08/kosular/): 8 Aralık 2026 Adana ve Antalya at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
