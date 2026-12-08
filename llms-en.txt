@@ -2,7 +2,7 @@
 
 > Independent Turkish-language analysis site for horse racing in Turkey (TJK races): daily race cards, rule-based AI-assisted predictions (top 4 + upset candidates), tipster comparison ("Yorumcu Borsası"), forecast odds/AGF, workouts, results and payouts; horse, jockey, trainer and racecourse statistics. Informational only, not betting advice (18+).
 
-Generated: 08.12.2026. Race date and page update date are distinct.
+Generated: 09.12.2026. Race date and page update date are distinct.
 
 ## Method
 Every runner is scored with the same rule table (handicap rating, recent form, times, weight, class, track/distance fit, workouts, jockey); the top 4 and upset candidates come from that score. Predictions are sealed with SHA-256 before the race (/tahmin-kaniti/). Backtest (06–28 Nov 2026, 354 races, internal): winner in top 4 ≈60%, top 4 + tipster favourite ≈74%.
@@ -12,16 +12,16 @@ Race cards, results, payouts, horse/jockey/trainer records and workouts are take
 
 ## Key pages (Turkish)
 - https://tjkdetay.com/ — Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay
-- https://tjkdetay.com/program/ — Adana ve Antalya TJK yarış programı | tjkdetay
-- https://tjkdetay.com/kosular/ — at yarışı tahminleri: Adana ve Antalya | TJK Detay
+- https://tjkdetay.com/program/ — İstanbul ve Şanlıurfa TJK yarış programı | tjkdetay
+- https://tjkdetay.com/kosular/ — at yarışı tahminleri: İstanbul ve Şanlıurfa | TJK Detay
 - https://tjkdetay.com/sonuclar/ — At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi
 - https://tjkdetay.com/yorumcu-borsasi/ — Yorumcu Borsası · TJK Detay
 - https://tjkdetay.com/surpriz-atlar/ — Sürpriz Atlar · TJK Detay
 - https://tjkdetay.com/favori-atlar/ — Favori Atlar · TJK Detay
 - https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/ — Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay
-- https://tjkdetay.com/altili-ganyan-tahminleri/ — Altılı ganyan tahminleri (8 Aralık): bugünkü altılı ayakları | TJK Detay
+- https://tjkdetay.com/altili-ganyan-tahminleri/ — Altılı ganyan tahminleri (9 Aralık): bugünkü altılı ayakları | TJK Detay
 - https://tjkdetay.com/altili-ganyan-sonuclari/ — Altılı ganyan sonuçları: altılı ne verdi? (6 Aralık) | TJK Detay
-- https://tjkdetay.com/muhtemel-agf/ — Muhtemel ganyan ve AGF (8 Aralık): Adana ve Antalya | TJK Detay
+- https://tjkdetay.com/muhtemel-agf/ — Muhtemel ganyan ve AGF (9 Aralık): İstanbul ve Şanlıurfa | TJK Detay
 - https://tjkdetay.com/galoplar/ — At yarışı galopları (5 Aralık): bugün koşacak atların idmanları | TJK Detay
 - https://tjkdetay.com/tahmin-kaniti/ — Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)
 - https://tjkdetay.com/basarili-tahminler/ — Başarılı tahminler: tutan altılı kuponlarımız | TJK Detay
