@@ -30,12 +30,12 @@ h2{font-size:1.15rem;margin:28px 0 12px;padding-bottom:6px;border-bottom:2px sol
 .badge{margin-left:auto;font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--chip);color:var(--acc)}
 .rk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .rk li{display:grid;grid-template-columns:28px minmax(0,1fr) 48px 32px 40px;align-items:center;gap:8px}
-.rk .no{background:var(--acc);color:#fff;font-weight:700;border-radius:6px;text-align:center;padding:1px 0;font-variant-numeric:tabular-nums}
+.rk .no:not(.mk){background:var(--acc);color:#fff;font-weight:700;border-radius:6px;text-align:center;padding:1px 0;font-variant-numeric:tabular-nums}
 .mk{font-weight:800;text-align:center;font-size:1.05rem;white-space:nowrap}
 .mk small{font-size:.65rem;font-weight:600;margin-left:1px}
 .mk.ok{color:var(--ok)}
 .mk.no{color:var(--no)}
-.rk .yedek .no{background:var(--mut);opacity:.8}
+.rk .yedek .no:not(.mk){background:var(--mut);opacity:.8}
 .rk .ad{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rk .yedek .ad{color:var(--mut)}
 .bar{height:6px;background:var(--chip);border-radius:3px;overflow:hidden}
