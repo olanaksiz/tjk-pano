@@ -2,7 +2,7 @@
 
 > Independent Turkish-language analysis site for horse racing in Turkey (TJK races): daily race cards, rule-based AI-assisted predictions (top 4 + upset candidates), tipster comparison ("Yorumcu Borsası"), forecast odds/AGF, workouts, results and payouts; horse, jockey, trainer and racecourse statistics. Informational only, not betting advice (18+).
 
-Generated: 14.12.2026. Race date and page update date are distinct.
+Generated: 15.12.2026. Race date and page update date are distinct.
 
 ## Method
 Every runner is scored with the same rule table (handicap rating, recent form, times, weight, class, track/distance fit, workouts, jockey); the top 4 and upset candidates come from that score. Predictions are sealed with SHA-256 before the race (/tahmin-kaniti/). Backtest (06–28 Nov 2026, 354 races, internal): winner in top 4 ≈60%, top 4 + tipster favourite ≈74%.
