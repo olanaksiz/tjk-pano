@@ -1383,6 +1383,7 @@ li.tut .hk-sonuc{color:var(--cim)} li.yan .hk-sonuc{color:var(--kirmizi)}
 .kx-ybar li.biz .kx-bar i{background:var(--cim)}
 .kx-ybar li.yf .kx-bar i{background:var(--amber)}
 .kx-yalt{font-size:12px;color:var(--soluk)}
+.kx-ydevam{font-size:12px;color:var(--soluk);margin:2px 0 6px}
 .kx-yalt em{font-style:normal;font-weight:700;color:var(--murekkep)}
 .kx-ybar li.yok .kx-yalt em{color:var(--kirmizi)}
 .kx-kozet{margin:10px 0 6px;font-size:13px;line-height:1.45;color:var(--murekkep)}
