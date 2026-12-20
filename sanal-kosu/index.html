@@ -422,8 +422,8 @@ function kostur(){
   let t0=Infinity;let si=0,fr=0;const X={},S={};
   const basla=()=>{if(t0===Infinity)t0=performance.now()};
   $('spl').textContent='Atlar start makinesinde…';
-  if(SES&&T){try{gong()}catch(_){}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Atlar start makinesinde. Startlar açıldı, koşu başladı!');u.lang='tr-TR';const v=TRV();if(v)u.voice=v;u.rate=1.1;u.pitch=SESV?0.95:0.6;
-      u.onend=()=>{$('spl').textContent='Start verildi ve koşu başladı!';basla()};speechSynthesis.speak(u)}catch(e){}setTimeout(basla,5000)}
+  if(SES&&T){let konustu=false;const konus=()=>{if(konustu)return;konustu=true;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Atlar start makinesinde. Startlar açıldı, koşu başladı!');u.lang='tr-TR';const v=TRV();if(v)u.voice=v;u.rate=1.1;u.pitch=SESV?0.95:0.6;
+      u.onend=()=>{$('spl').textContent='Start verildi ve koşu başladı!';basla()};speechSynthesis.speak(u)}catch(e){}};try{STA.onended=konus;STA.currentTime=0;const pr=STA.play();if(pr&&pr.catch)pr.catch(()=>{try{gongSentez()}catch(_){}konus()});setTimeout(konus,4500)}catch(e){try{gongSentez()}catch(_){}konus()}setTimeout(basla,9000)}
   else setTimeout(basla,T?400:0);
   const step=t=>{const e=Math.max(0,t-t0);let bitti=true;fr++;
     K.atlar.forEach(a=>{const F=fin[a.no],q=T?e/F:1.2;let pr;
