@@ -385,7 +385,8 @@ function TRV(){try{yukV();const V=VOX.filter(v=>/^tr/i.test(v.lang)||/turk|türk
   V.sort((a,b)=>(/natural|online/i.test(b.name)?1:0)-(/natural|online/i.test(a.name)?1:0));
   SESV=V.find(v=>ERKEK.test(v.name))||null;return SESV||V.find(v=>!KADIN.test(v.name))||V[0]}catch(e){return null}}
 let AC=null;const STA=new Audio('/assets/sanal-start.mp3?v=2');STA.preload='auto';
-function gong(){if(!SES)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();
+function gong(){if(!SES)return;try{STA.currentTime=0;const pr=STA.play();if(pr&&pr.then){pr.catch(()=>gongSentez())}return}catch(e){}gongSentez()}
+function gongSentez(){if(!SES)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();
   const t0=AC.currentTime+.02,M=AC.createGain();M.gain.value=.35;
   const hp=AC.createBiquadFilter();hp.type='highpass';hp.frequency.value=600;M.connect(hp);hp.connect(AC.destination);
   // elektrikli start zili: tokmak saniyede ~22 kez çana vurur (1,25 sn), çan kısmi frekansları
